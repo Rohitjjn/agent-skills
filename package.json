@@ -1,1 +1,17 @@
-
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A directory of reusable AI agent skills.",
+  "scripts": {
+    "install-skills": "bash scripts/install.sh",
+    "screenshot:frontend": "node skills/frontend-designer/scripts/screenshot.mjs"
+  },
+  "dependencies": {
+    "@chenglou/pretext": "1.0.0"
+  },
+  "devDependencies": {
+    "playwright": "*"
+  }
+}

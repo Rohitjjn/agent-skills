@@ -1,0 +1,20 @@
+node_modules/
+.DS_Store
+*.log
+.env*
+
+# Browser automation profiles and caches
+.playwright/
+playwright/.cache/
+.tmp-browser-profile*/
+tmp/browser-profile*/
+**/user-data-dir/
+**/chrome-profile/
+
+# Generated verification output (intentional skill assets remain tracked)
+/screenshots/
+**/screenshots/
+/tmp/
+/.tmp/
+/skills/*/scripts/*.png
+/skills/*/scripts/*.json

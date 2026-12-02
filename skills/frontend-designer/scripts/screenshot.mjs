@@ -131,7 +131,7 @@ async function main() {
   console.log(JSON.stringify({ ...report, reportPath }, null, 2));
 
   const hasOverflow = report.viewportResults.some((result) => result.horizontalOverflow);
-  if (args.strict && (hasOverflow || pageErrors.length > 0)) process.exitCode = 1;
+  if (args.strict && (hasOverflow || pageErrors.length > 0 || consoleErrors.length > 0)) process.exitCode = 1;
 }
 
 main().catch((error) => {

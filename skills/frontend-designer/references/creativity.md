@@ -1,44 +1,51 @@
-# Creativity menu
+# Creative exploration without gimmicks
 
-Use this as a spark after defining the subject and user job—not as a checklist or a template. Verify current versions and licences again when adopting a tool.
+> This reference extends the subject-led creative intent of Anthropic's frontend-design skill under Apache-2.0. See NOTICE.md.
 
-## Hero and signature moments
+Creativity makes the product more recognisable, understandable, or satisfying. It is not a quota of animations, 3D scenes, unusual colours, or decorative elements.
 
-- Live product demo or configurable preview — best when the product's value is something visitors can try; native HTML/CSS/JS (low).
-- Data-shaped SVG/canvas illustration — when the product has meaningful real data or geometry; native APIs (low–medium).
-- WebGL scene or particle field — when depth or motion belongs to the subject, not as ambient decoration; [three.js](https://github.com/mrdoob/three.js) (MIT, high) or [tsParticles](https://github.com/tsparticles/tsparticles) (MIT, medium–high).
-- Interactive 3D product model — when inspecting an object is part of the buying/learning task; [model-viewer](https://github.com/google/model-viewer) (Apache-2.0, medium–high).
-- Variable-font or kinetic headline — when the words themselves carry the identity; native CSS and a properly licensed variable font (low–medium).
+## 1. Generate concepts, not effects
 
-## Motion systems
+Begin with the product's actual world: materials, tools, environments, rituals, vocabulary, recurring actions, meaningful data, geometry, user-generated content, and audience expectations.
 
-- Scroll-linked reveal or story progression — use native CSS scroll-driven animations with a static fallback (platform feature, low).
-- Route/page transition — use the View Transitions API where supported and retain an immediate fallback (platform feature, low).
-- Smooth scrolling — only for a clear narrative reason, never to take control away from the visitor; [Lenis](https://github.com/darkroomengineering/lenis) (MIT, medium).
+Generate ideas across different dimensions:
+- **Composition:** a distinctive grid, spatial relationship, editorial rhythm, or density.
+- **Typography:** a typographic voice, scale, expressive treatment, or reading structure.
+- **Visual evidence:** an authored diagram, meaningful data visualisation, real imagery, or product preview.
+- **Interaction:** an inspectable object, configurator, comparison, contextual reveal, or useful workflow.
+- **Atmosphere:** a restrained use of texture, sound, depth, or motion when it belongs to the subject.
 
-## Small moments of delight
+Do not force one idea from every category. The strongest direction may be almost entirely typographic, or a highly functional data workspace with no decorative flourish.
 
-- Tactile pressed/selected states and immediate action feedback — native CSS/JS (low).
-- Useful empty-state illustration or progress response — native SVG/CSS, tied to a real state (low).
-- Quiet easter egg or locale-aware greeting — only when it adds a human detail without distracting; native JS (low).
-- Sound toggle — optional, off by default, with a visible control; Web Audio API (platform feature, low–medium).
+## 2. Select with a utility test
 
-## Assets and design foundations
+For each candidate idea ask:
+1. What concrete user or communication problem does it solve?
+2. Which detail in the actual subject inspired it?
+3. Does it improve clarity, comprehension, trust, recall, or task completion?
+4. What is the implementation, accessibility, performance, and maintenance cost?
+5. Is there a simpler expression with the same benefit?
 
-- Self-hosted font files and subsets — use [Fontsource](https://github.com/fontsource/fontsource) tooling (MIT); check the selected font family's own licence (often OFL) before shipping (low).
-- Token primitives — [Open Props](https://github.com/argyleink/open-props) (MIT, low); use only the properties that fit the project's own system.
-- Subject-made texture, patterns, and diagrams — create with SVG/CSS/canvas; no external licence, low cost.
-- Advanced text layout — prefer CSS first; use custom canvas/measurement only when the idea requires it and keep real text accessible in the DOM.
+Reject ideas whose only justification is "it looks cool". Reject a complex effect if a native layout or clear diagram communicates better.
 
-## Locale and cultural detail
+## 3. Spend distinctiveness wisely
 
-- Indic type — pair a Latin family with Noto Sans Devanagari, Hind, or Mukta when needed; verify the chosen font file's OFL/licence and test conjuncts and matras (low when self-hosted).
-- Regional motifs and palettes — derive them from the actual place, craft, or community; avoid decorative borrowing and explain the connection.
+A strong interface usually has one dominant signature decision and a supporting visual grammar. The signature can be a composition, type treatment, information display, interaction, or visual asset. It does not need to be animated or above the fold in every application.
 
-## Selection example
+Keep supporting components quiet enough that users can identify the primary hierarchy. Repetition should establish a system, not flatten every object into the same card.
 
-A tea brand might make the steam above its real cup the animated hero detail; that idea comes from tea itself, not from a reusable animation preset.
+## 4. Avoid the creativity trap
 
-## Tool verification notes
+Do not add 3D, WebGL, particles, parallax, or sound by default. Do not force 2–3 memorable elements onto a screen regardless of content. Do not invent elaborate brand mythology unsupported by the brief. Do not use a gimmick to hide weak information architecture. Do not add a dependency just to create a portfolio-style effect. Do not mistake unusual for distinctive or minimal for generic.
 
-Repository and licence files checked for the listed projects on 2026-12-02. Repository activity was current at review time for three.js, tsParticles, Lenis, model-viewer, Fontsource, and Open Props. Recheck before adoption; maintenance and browser support can change. Costs are qualitative, not benchmark claims.
+If the concept would be equally plausible for five unrelated products, return to the subject and user job.
+
+## 5. Prototype high-risk ideas early
+
+Before committing to an expensive effect or interaction, build a small proof. Verify relevant browser/API support, mobile and keyboard behaviour, reduced motion and static fallback, asset/runtime cost, and real content with long labels or values.
+
+If the idea fails, simplify or discard it. Do not keep it merely because implementation time has already been spent.
+
+## 6. Final subtraction
+
+Before delivery, identify one visual or interaction element that can be removed without reducing meaning or usability. Remove it if it is merely ornamental. The objective is not maximum effect; it is maximum coherence.

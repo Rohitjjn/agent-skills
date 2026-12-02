@@ -1,70 +1,74 @@
 # Agent Skills
 
-A small collection of reusable agent instructions. Each skill lives under `skills/<name>/` and is discovered through its `SKILL.md`.
-
-## Repository layout
-
-```text
-.
-├── package.json
-├── scripts/
-│   └── install.sh
-└── skills/
-    └── frontend-designer/
-        ├── SKILL.md
-        ├── references/
-        │   ├── anti-generic.md
-        │   └── creativity.md
-        ├── scripts/
-        │   └── screenshot.mjs
-        └── tests/
-            └── prompts.md
-```
+Reusable, modular instructions for coding agents. Each skill lives under skills/<name>/ and is discovered through its SKILL.md.
 
 ## Available skills
 
 | Skill | Purpose |
 |---|---|
-| `frontend-designer` | Plans, designs, builds, and verifies distinctive websites, landing pages, dashboards, web-app interfaces, and components. |
+| frontend-designer | Design, architect, implement, and verify distinctive marketing sites and product interfaces. |
 
-### How the frontend-designer skill works
+## Frontend Designer v3
 
-The skill grounds decisions in the product's subject and audience, then presents a two-pass design plan **before writing frontend code**. Pass one defines a compact palette, typography, layout wireframe, alignment, principles, and 2–3 creative ideas. Pass two challenges generic defaults, checks the brief and uniqueness tests, and records revisions. Only then does implementation begin.
+This is an extensive, Apache-2.0-attributed derivative of Anthropic's frontend-design skill, expanded with:
+- visual direction and subject-specific design method;
+- product interface architecture for dashboards and multi-screen apps;
+- interaction contracts, state coverage, and interface writing;
+- frontend engineering and maintainability guidance;
+- role-based design review council (real subagents when available, clearly labelled reasoning passes otherwise);
+- responsive, accessibility, visual, and functional QA;
+- screenshot tooling and controlled evaluation prompts.
 
-Its creativity layer starts with the product's real-world materials, vocabulary, rituals, and visual language. It develops a small set of subject-specific ideas, chooses one signature moment plus supporting details, and prefers native techniques. External libraries and assets are optional, licence-checked, and noted at delivery. Creativity never outranks clarity, the main user task, accessibility, or performance.
+The skill deliberately avoids a rigid design formula. It does not require arbitrary numbers of colours, cards, effects, or creative elements. The user's brief, user job, coherence, and quality floor govern decisions.
+
+## Repository layout
+
+skills/frontend-designer/
+- SKILL.md
+- NOTICE.md
+- LICENSE.txt
+- references/
+  - anti-generic.md
+  - creativity.md
+  - design-direction.md
+  - frontend-engineering.md
+  - interaction-systems.md
+  - product-interfaces.md
+  - quality-review.md
+  - review-council.md
+- scripts/screenshot.mjs
+- tests/evaluation.md
+- tests/prompts.md
 
 ## Install
 
-```bash
-git clone https://github.com/Rohitjjn/agent-skills.git
-cd agent-skills
-npm install
-bash scripts/install.sh
-```
+    git clone https://github.com/Rohitjjn/agent-skills.git
+    cd agent-skills
+    npm install
+    bash scripts/install.sh
 
-The installer links every skill folder containing `SKILL.md` into Claude Code and OpenCode skill directories. Use `bash scripts/install.sh --target "$HOME/.cursor/skills"` for a custom discovery directory. Existing destinations are intentionally left untouched.
+To install into one custom agent discovery directory:
+
+    bash scripts/install.sh --target "$HOME/.cursor/skills"
+
+The installer links skill directories containing SKILL.md into Claude Code and OpenCode by default. Existing destinations are left untouched.
 
 ## Screenshot verification
 
 Install Chromium once:
 
-```bash
-npx playwright install chromium
-```
+    npx playwright install chromium
 
-Run the verifier against a URL or local HTML file:
+Capture fold and full-page screenshots at mobile, tablet, and desktop sizes:
 
-```bash
-node skills/frontend-designer/scripts/screenshot.mjs ./index.html
-node skills/frontend-designer/scripts/screenshot.mjs http://localhost:5173 --label review
-```
+    node skills/frontend-designer/scripts/screenshot.mjs http://localhost:5173 --label review
 
-It writes full-page and above-the-fold screenshots at 375px and 1280px under `screenshots/`, then prints JSON covering console errors, horizontal overflow, and images without alt attributes. Open the fold images and inspect them; the report does not assess visual quality or calculate contrast.
+The script writes screenshots and a JSON heuristic report. Use --strict to fail on JavaScript errors or horizontal overflow. The report does not calculate colour contrast, certify WCAG conformance, or replace manual visual and interaction review.
 
-## Quick test prompts
+## Controlled skill evaluation
 
-See `skills/frontend-designer/tests/prompts.md` for landing-page, dashboard, and redesign smoke-test prompts.
+See skills/frontend-designer/tests/prompts.md and evaluation.md. Compare skills in fresh workspaces with the same model, tools, budget, and prompt. Record immutable skill commits, confirm skill loading, score blind where practical, and run at least three trials before claiming a consistent winner.
 
-## Adding a skill
+## Attribution
 
-Add `skills/<skill-name>/SKILL.md`. Optional `references/`, `scripts/`, `tests/`, and `assets/` directories can hold material used by that skill. The installer discovers skills from `SKILL.md`; it does not depend on a fixed folder layout.
+The frontend-design foundation is derived from Anthropic's Apache-2.0-licensed skill. See skills/frontend-designer/NOTICE.md and LICENSE.txt. This project is an independent derivative, not an official Anthropic product or endorsement.

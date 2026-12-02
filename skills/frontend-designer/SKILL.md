@@ -40,7 +40,7 @@ Lower number wins. Rule 5 is a floor, never a trade-off.
 ## Workflow
 
 1. **Choose the mode and inspect the project.** Read the relevant UI, stack, tokens, assets, and conventions before proposing changes. Use plain HTML/CSS/JS only when no stack exists.
-2. **Ground the brief.** Record six lines: Product + audience + main job; Reason to visit; Tone/direction or supplied tokens; Concept from the subject's world; Signature moment; Constraints/stack. If the subject is unclear, propose one concrete subject, audience, and job; ask at most 3 short questions. If answers are unavailable, state assumptions and continue.
+2. **Ground the brief.** Record six lines: Product + audience + main job; Reason to visit; Tone/direction or supplied tokens; Concept from the subject's world; Signature moment; Constraints/stack. If the subject is unclear, propose one concrete subject, audience, and job and ask the user to confirm; ask at most 3 short questions. If answers are unavailable, state assumptions and continue.
 3. **Resolve design input.** Read supplied `design.md`/tokens and use them exactly; flag real issues such as low contrast without silently changing values. With no direction, propose ONE subject-led palette and ONE alternative with a one-line reason, then proceed with the first unless the user objects. Only Redesign mode with existing brand colours requires approval before changing them.
 4. **Plan before code — pass 1.** Present a compact design plan: 4–6 named hex colours (or exact supplied tokens), type families/roles and a clear scale, layout concept with an ASCII wireframe, alignment, 2–3 principles, and the proposed creative elements. Name the subject-world details that inspired the choices.
 5. **Review the plan — pass 2.** Check it against `references/anti-generic.md`, the brief, and Rules 0–5. Replace any unexamined default; test uniqueness with the logo-hidden and swap tests. State what changed and why. Show the revised plan before coding; do not add an approval gate unless a rule above requires one.
@@ -54,7 +54,7 @@ Lower number wins. Rule 5 is a floor, never a trade-off.
 - Start with a subject-world inventory: materials, tools, rituals, vocabulary, places, sound, movement, and cultural cues. Use the brief's real content.
 - Generate distinct idea seeds before choosing: for example, a product interaction, a visual/type treatment, and a small moment of delight. Select only what serves the user's job.
 - Tie each selected idea to a concrete subject detail and explain that link. If it would work unchanged for another industry, reject it and try again.
-- Creativity must not hide the main action, delay content, or beat Rules 1–3. Spend boldness in one place; keep the rest disciplined.
+- Creativity must not hide the main action, delay content, or beat Rules 1–3. Spend boldness in one place; keep the rest disciplined. Remove one unnecessary accessory before delivery.
 - Prefer native HTML/CSS/JS and platform APIs; add one small library only when it materially enables the idea. A library serves the idea, never replaces it.
 - Each effect must work at 375px, avoid layout shift, respect `prefers-reduced-motion`, and remain keyboard and screen-reader usable. Fall back to a static/native treatment when needed.
 - Verify external tools and assets before use. Allow MIT, Apache-2.0, BSD, OFL, CC0, or clearly free-to-use assets; pin CDN versions and record licences in the delivery note.
@@ -62,7 +62,7 @@ Lower number wins. Rule 5 is a floor, never a trade-off.
 ## Visual and interaction craft
 
 - The hero is the most characteristic thing in the subject's world: a real product, useful data, live demo, image, headline, or interaction—not an automatic stats-and-gradient formula.
-- Use one or two type families chosen for this project, a deliberate type scale, intentional weight/spacing, and body lines under 80 characters. Headline type is part of the visual composition.
+- Choose typefaces for this brief rather than repeating habitual picks; use one family or two clearly distinct families, a deliberate type scale, and intentional weights/spacing. Keep body lines under 80 characters; serif body text needs slightly more line-height than sans. Headline type is part of the visual composition.
 - Avoid habitual single-word colour/italic emphasis, ALL-CAPS labels, needless eyebrow labels, decorative numbering, and borders/dividers that encode no information.
 - Use non-user-triggered motion sparingly: one orchestrated moment beats scattered entrances. Interaction feedback should respond to the user's action.
 - CTAs name the exact result and keep that wording through the flow. Errors explain what happened and how to fix it without apologising; empty states suggest an action. Use active voice, sentence case, plain verbs, and no filler.

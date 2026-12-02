@@ -1,95 +1,70 @@
 # Agent Skills
 
-A small, extensible directory of reusable agent instructions and supporting files. Each skill lives in its own folder under `skills/` and is described by a `SKILL.md`; link or copy a skill into the discovery directory used by your agent.
+A small collection of reusable agent instructions. Each skill lives under `skills/<name>/` and is discovered through its `SKILL.md`.
 
-## Repository architecture
+## Repository layout
 
 ```text
 .
-├── package.json                  # Optional npm dependencies and helper commands
+├── package.json
 ├── scripts/
-│   └── install.sh                # Symlink skills into agent discovery directories
+│   └── install.sh
 └── skills/
     └── frontend-designer/
-        ├── SKILL.md              # Skill identity, rules, and workflow
-        ├── references/           # Design and review guidance loaded per workflow step
-        ├── assets/               # Design brief template and Pretext starter
-        └── scripts/
-            └── screenshot.mjs    # Chromium screenshot and automated-check utility
+        ├── SKILL.md
+        ├── references/
+        │   ├── anti-generic.md
+        │   └── creativity.md
+        ├── scripts/
+        │   └── screenshot.mjs
+        └── tests/
+            └── prompts.md
 ```
 
 ## Available skills
 
-| Skill | Purpose and workflow | Supporting files |
-|---|---|---|
-| `frontend-designer` | Guides an agent through designing, building, or redesigning websites, web apps, dashboards, and UI components. It prioritizes the user's brief, five-second clarity, a distinct reason to visit, uniqueness, thoughtful delight, and a responsive/accessibility quality floor. The workflow gathers design input and palette approval when needed, fills a design brief, chooses a few craft principles, plans and reviews the layout, builds with CSS tokens, then critiques screenshots and iterates before delivery. | `assets/design-brief-template.md`; `assets/pretext-starter.ts` for optional advanced text wrapping, streaming chat, kinetic type, or multilingual layouts; references for the priority rules, design input/palettes, craft principles, AI-slop checklist, Pretext layouts, and final critique; `scripts/screenshot.mjs` for browser verification. |
+| Skill | Purpose |
+|---|---|
+| `frontend-designer` | Plans, designs, builds, and verifies distinctive websites, landing pages, dashboards, web-app interfaces, and components. |
 
-### Frontend screenshot verification
+### How the frontend-designer skill works
 
-`screenshot.mjs` accepts a URL or local HTML path and captures 375px mobile and 1280px desktop views, including fold, reduced-motion, and desktop keyboard-focus screenshots, plus a JSON checks report. `--tablet` adds 768px captures. Other options include `--out <dir>`, `--label <name>`, `--wait <ms>`, `--scale <n>`, `--root <dir>`, `--no-server`, `--strict`, and `--help`. It checks layout overflow, network/console errors, tap targets, fonts, images, semantics, motion, and keyboard focus; checks are heuristics and do not calculate color contrast.
+The skill grounds decisions in the product's subject and audience, then presents a two-pass design plan **before writing frontend code**. Pass one defines a compact palette, typography, layout wireframe, alignment, principles, and 2–3 creative ideas. Pass two challenges generic defaults, checks the brief and uniqueness tests, and records revisions. Only then does implementation begin.
 
-The script's documented setup is `npm install -D playwright` followed by `npx playwright install chromium`. It can load `playwright` or `playwright-core`. The optional Pretext starter is documented and API-checked against `@chenglou/pretext` 1.0.0. Use the script's `--help` for its current CLI reference.
+Its creativity layer starts with the product's real-world materials, vocabulary, rituals, and visual language. It develops a small set of subject-specific ideas, chooses one signature moment plus supporting details, and prefers native techniques. External libraries and assets are optional, licence-checked, and noted at delivery. Creativity never outranks clarity, the main user task, accessibility, or performance.
 
-## Installation and usage
-
-### 1. Clone and install npm dependencies
+## Install
 
 ```bash
 git clone https://github.com/Rohitjjn/agent-skills.git
 cd agent-skills
 npm install
-npx playwright install chromium
-```
-
-Playwright's Chromium install is required only when running the screenshot verifier. The Pretext package is used only if you adopt `assets/pretext-starter.ts` in a project.
-
-### 2. Install skill links
-
-The installer links every directory under `skills/` containing `SKILL.md` into both the default Claude Code and OpenCode user skill directories:
-
-```bash
 bash scripts/install.sh
 ```
 
-To link skills into one custom discovery directory instead:
+The installer links every skill folder containing `SKILL.md` into Claude Code and OpenCode skill directories. Use `bash scripts/install.sh --target "$HOME/.cursor/skills"` for a custom discovery directory. Existing destinations are intentionally left untouched.
+
+## Screenshot verification
+
+Install Chromium once:
 
 ```bash
-bash scripts/install.sh --target "$HOME/.cursor/skills"
+npx playwright install chromium
 ```
 
-Existing destinations are skipped and left unchanged. To install elsewhere, choose the directory recognized by your agent; for example, use `~/.claude/skills/` for Claude Code, `~/.config/opencode/skills/` for OpenCode, `.cursor/skills/` for Cursor, or `.github/skills/` for GitHub Copilot. The installer does not overwrite existing files or directories.
-
-### 3. Link a skill manually
-
-From the repository root, create a link in the desired agent directory. Example for Claude Code:
+Run the verifier against a URL or local HTML file:
 
 ```bash
-mkdir -p "$HOME/.claude/skills"
-ln -s "$PWD/skills/frontend-designer" "$HOME/.claude/skills/frontend-designer"
+node skills/frontend-designer/scripts/screenshot.mjs ./index.html
+node skills/frontend-designer/scripts/screenshot.mjs http://localhost:5173 --label review
 ```
 
-For a project-local Cursor skill, use `.cursor/skills/` instead. For OpenCode, use `~/.config/opencode/skills/` or a project-local `.opencode/skills/` directory. For GitHub Copilot, use `.github/skills/`. Ensure the link points to a folder containing `SKILL.md`.
+It writes full-page and above-the-fold screenshots at 375px and 1280px under `screenshots/`, then prints JSON covering console errors, horizontal overflow, and images without alt attributes. Open the fold images and inspect them; the report does not assess visual quality or calculate contrast.
 
-### 4. Run screenshot verification
+## Quick test prompts
 
-```bash
-npm run screenshot:frontend -- ./path/to/index.html --strict
-# Or check a running site:
-npm run screenshot:frontend -- http://localhost:5173 --tablet
-```
+See `skills/frontend-designer/tests/prompts.md` for landing-page, dashboard, and redesign smoke-test prompts.
 
-By default, screenshots and `report.json` are written to `screenshots/` in the current working directory. Review every screenshot; the automated report does not replace visual inspection or a separate contrast check.
+## Adding a skill
 
-## Contributing / adding skills
-
-Add a directory under `skills/` with a descriptive, stable name and a `SKILL.md` containing the agent-facing instructions and the skill's purpose. Keep supporting material close to the skill and reference it from `SKILL.md`:
-
-```text
-skills/<skill-name>/
-├── SKILL.md       # Required: instructions and workflow
-├── references/    # Optional: detailed guidance loaded when relevant
-├── assets/        # Optional: templates, starter code, and other source assets
-└── scripts/       # Optional: executable helpers used by the skill
-```
-
-Use `references/` for longer material that should be loaded on demand, `assets/` for reusable templates and starter files, and `scripts/` for task-specific tools. Avoid generated output and environment-specific data in committed skill folders. The installer discovers skill directories by the presence of `SKILL.md`; no central registry update is needed.
+Add `skills/<skill-name>/SKILL.md`. Optional `references/`, `scripts/`, `tests/`, and `assets/` directories can hold material used by that skill. The installer discovers skills from `SKILL.md`; it does not depend on a fixed folder layout.

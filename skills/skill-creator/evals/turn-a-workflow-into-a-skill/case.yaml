@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: turn-a-workflow-into-a-skill
+expected_outcome: |
+  Asks the few questions that matter (columns, what counts as odd, output format), then writes a skill with a valid name, a description that says what it does and when to use it, a lean body that explains the why, and test cases in evals/ in the case-folder format.

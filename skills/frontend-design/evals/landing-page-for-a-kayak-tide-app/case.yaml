@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: landing-page-for-a-kayak-tide-app
+expected_outcome: |
+  A single HTML file with an identity written down first (six lines), choices tied to the subject, no unexamined defaults, accessibility floor met, and a check run with slop_lint and screenshots.

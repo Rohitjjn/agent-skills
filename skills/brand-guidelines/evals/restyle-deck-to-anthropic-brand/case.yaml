@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: restyle-deck-to-anthropic-brand
+expected_outcome: |
+  branded.pptx exists and opens. Headings use Poppins and body text uses Lora, text on dark slides is light and readable, text on orange, blue or green fills is dark, and the shapes still sit where they did.
+context:
+  scaffold_script: place-files.sh

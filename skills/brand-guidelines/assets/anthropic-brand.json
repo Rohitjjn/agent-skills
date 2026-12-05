@@ -1,0 +1,26 @@
+{
+  "colors": {
+    "dark": "#141413",
+    "light": "#faf9f5",
+    "mid_gray": "#b0aea5",
+    "light_gray": "#e8e6dc",
+    "orange": "#d97757",
+    "blue": "#6a9bcc",
+    "green": "#788c5d"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Poppins",
+      "fallback": "Arial"
+    },
+    "body": {
+      "family": "Lora",
+      "fallback": "Georgia"
+    }
+  },
+  "text_on": {
+    "orange": "dark",
+    "blue": "dark",
+    "green": "dark"
+  }
+}

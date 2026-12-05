@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<!--
+  Viewer template for generative art. Copy it, then change three regions:
+    1. TOKENS      the interface colours and fonts. Take them from this piece's identity.
+                   The chrome should recede or echo the art; it should not carry a house style.
+    2. PARAMETERS  the controls this algorithm needs (the sample has depth, gutter, three colours).
+    3. ALGORITHM   the generative system, drawn from your philosophy. The sample is a throwaway
+                   recursive subdivision that only proves the plumbing; replace it entirely.
+  The rest works as it is: seed navigation, Regenerate / Reset / Download PNG, arrow-key seed
+  stepping, visible focus, a responsive canvas, and deterministic output for a given seed.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generative Art Viewer</title>
+<!-- Pinned on purpose: seeds only reproduce within one p5 version. 1.11.x is the last 1.x line. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.13/p5.min.js"></script>
+<style>
+/* 1. TOKENS */
+:root {
+  --ui-bg: #ececea;
+  --ui-panel: #ffffff;
+  --ui-ink: #1b1b1b;
+  --ui-muted: #595959;
+  --ui-line: #cfcfcb;
+  --ui-accent: #1b1b1b;
+  --ui-accent-ink: #ffffff;
+  --ui-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ui-font-display: var(--ui-font);
+}
+* { box-sizing: border-box; margin: 0; }
+body { font: 14px/1.45 var(--ui-font); background: var(--ui-bg); color: var(--ui-ink); }
+.app { display: grid; grid-template-columns: minmax(260px, 320px) 1fr; min-height: 100vh; }
+.sidebar { background: var(--ui-panel); border-right: 1px solid var(--ui-line); padding: 20px; display: flex; flex-direction: column; gap: 22px; }
+h1 { font: 600 1.25rem/1.2 var(--ui-font-display); }
+.subtitle { color: var(--ui-muted); margin-top: 4px; }
+h2 { font-size: .75rem; font-weight: 600; letter-spacing: .02em; color: var(--ui-muted); margin-bottom: 8px; }
+.group { margin-bottom: 12px; }
+.group label { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.value { font-variant-numeric: tabular-nums; color: var(--ui-muted); }
+input[type=range] { width: 100%; accent-color: var(--ui-accent); }
+input[type=number] { width: 100%; font: inherit; padding: .4rem .5rem; border: 1px solid var(--ui-line); background: var(--ui-panel); color: var(--ui-ink); }
+input[type=color] { width: 44px; height: 28px; border: 1px solid var(--ui-line); padding: 0; background: none; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.swatch { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+button { font: inherit; padding: .45rem .8rem; border: 1px solid var(--ui-ink); background: transparent; color: var(--ui-ink); border-radius: 2px; cursor: pointer; }
+button.primary { background: var(--ui-accent); color: var(--ui-accent-ink); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--ui-ink); outline-offset: 2px; }
+.stage { display: grid; place-items: center; padding: 20px; }
+#canvas-container canvas { width: min(100%, calc(100vh - 40px)) !important; height: auto !important; aspect-ratio: 1; display: block; box-shadow: 0 0 0 1px var(--ui-line); }
+@media (prefers-reduced-motion: no-preference) { button { transition: background-color .12s; } button:hover { background: var(--ui-ink); color: var(--ui-panel); } }
+@media (max-width: 760px) { .app { grid-template-columns: 1fr; } .sidebar { border-right: 0; border-bottom: 1px solid var(--ui-line); } }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <header>
+      <h1>TITLE: EDIT</h1>
+      <div class="subtitle">One line on the idea: EDIT</div>
+    </header>
+
+    <!-- Seed: keep as is -->
+    <section aria-labelledby="seed-h">
+      <h2 id="seed-h">Seed</h2>
+      <label for="seed-input" class="value" id="seed-live" aria-live="polite">Current seed</label>
+      <input type="number" id="seed-input" min="1" value="12345" onchange="updateSeed()">
+      <div class="row">
+        <button id="btn-prev" onclick="previousSeed()">Prev</button>
+        <button id="btn-next" onclick="nextSeed()">Next</button>
+        <button id="btn-random" onclick="randomSeedAndUpdate()">Random</button>
+      </div>
+    </section>
+
+    <!-- 2. PARAMETERS: one control per parameter your algorithm reads -->
+    <section aria-labelledby="param-h">
+      <h2 id="param-h">Parameters</h2>
+      <div class="group"><label for="depth">Depth <span class="value" id="depth-value">6</span></label>
+        <input type="range" id="depth" min="1" max="9" step="1" value="6" oninput="updateParam('depth', this.value)"></div>
+      <div class="group"><label for="gutter">Gutter <span class="value" id="gutter-value">6</span></label>
+        <input type="range" id="gutter" min="0" max="30" step="1" value="6" oninput="updateParam('gutter', this.value)"></div>
+    </section>
+
+    <section aria-labelledby="color-h">
+      <h2 id="color-h">Colours</h2>
+      <div class="swatch"><input type="color" id="color0" aria-label="Colour 1" oninput="updateColor(0, this.value)"><span class="value" id="color0-value"></span></div>
+      <div class="swatch"><input type="color" id="color1" aria-label="Colour 2" oninput="updateColor(1, this.value)"><span class="value" id="color1-value"></span></div>
+      <div class="swatch"><input type="color" id="color2" aria-label="Colour 3" oninput="updateColor(2, this.value)"><span class="value" id="color2-value"></span></div>
+    </section>
+
+    <!-- Actions: keep as is -->
+    <section aria-labelledby="act-h">
+      <h2 id="act-h">Actions</h2>
+      <div class="row">
+        <button id="btn-regen" onclick="render()">Regenerate</button>
+        <button id="btn-reset" onclick="resetParameters()">Reset</button>
+        <button id="btn-download" class="primary" onclick="downloadPNG()">Download PNG</button>
+      </div>
+    </section>
+  </aside>
+
+  <main class="stage"><div id="canvas-container" role="img" aria-label="Generative artwork for the current seed"></div></main>
+</div>
+
+<script>
+/* ---------------------------------------------------------------------------
+   Seeded randomness. All randomness in the algorithm goes through rand()/pick(),
+   which use our own PRNG, so a seed gives the same composition whichever p5 loads.
+   Do not call Math.random() or Date.now() inside the algorithm (the Random button is the exception).
+   If you use p5's noise(), noiseSeed() is set in render(); that part is reproducible only for the pinned p5.
+--------------------------------------------------------------------------- */
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+let rng = mulberry32(1);
+const rand = (a = 0, b = 1) => a + (b - a) * rng();
+const pick = (arr) => arr[Math.floor(rng() * arr.length)];
+
+/* 2. PARAMETERS */
+const DEFAULTS = { seed: 12345, depth: 6, gutter: 6, palette: ['#1f3a5f', '#e0b43c', '#c9d6df'] };
+let params = { ...DEFAULTS, palette: [...DEFAULTS.palette] };
+
+/* 3. ALGORITHM: replace all of this. Draw in a fixed 1200 x 1200 design space; CSS scales it to fit. */
+const SIZE = 1200;
+
+function setup() {
+  pixelDensity(1);                       // identical pixels on every screen, and exports at 1200 x 1200
+  createCanvas(SIZE, SIZE).parent('canvas-container');
+  noLoop();                              // a still piece. For motion: remove noLoop(), and see "Motion" in SKILL.md
+  syncControls();
+  render();
+}
+
+function draw() {
+  background(244);
+  subdivide(0, 0, SIZE, SIZE, 0);
+}
+
+function subdivide(x, y, w, h, d) {
+  const g = params.gutter;
+  if (d >= params.depth || w < 90 || h < 90 || (d > 2 && rng() < 0.18)) {
+    noStroke(); fill(pick(params.palette)); rect(x + g, y + g, w - 2 * g, h - 2 * g);
+    return;
+  }
+  const vertical = w > h ? true : h > w ? false : rng() < 0.5;
+  const t = rand(0.3, 0.7);
+  if (vertical) { subdivide(x, y, w * t, h, d + 1); subdivide(x + w * t, y, w * (1 - t), h, d + 1); }
+  else { subdivide(x, y, w, h * t, d + 1); subdivide(x, y + h * t, w, h * (1 - t), d + 1); }
+}
+
+/* Plumbing: keep from here down (edit updateParam/syncControls only if you rename parameters) */
+function render() {
+  rng = mulberry32(params.seed);
+  randomSeed(params.seed);
+  noiseSeed(params.seed);
+  redraw();
+}
+
+function updateParam(name, value) {
+  params[name] = Number(value);
+  document.getElementById(name + '-value').textContent = value;
+  render();
+}
+
+function updateColor(i, value) {
+  params.palette[i] = value;
+  document.getElementById('color' + i + '-value').textContent = value;
+  render();
+}
+
+function syncControls() {
+  document.getElementById('seed-input').value = params.seed;
+  document.getElementById('seed-live').textContent = 'Seed ' + params.seed;
+  for (const k of ['depth', 'gutter']) {
+    document.getElementById(k).value = params[k];
+    document.getElementById(k + '-value').textContent = params[k];
+  }
+  params.palette.forEach((c, i) => {
+    document.getElementById('color' + i).value = c;
+    document.getElementById('color' + i + '-value').textContent = c;
+  });
+}
+
+function setSeed(n) {
+  params.seed = Math.max(1, Math.floor(n));
+  syncControls();
+  render();
+}
+function updateSeed() {
+  const n = parseInt(document.getElementById('seed-input').value, 10);
+  if (n > 0) setSeed(n); else syncControls();
+}
+function previousSeed() { setSeed(params.seed - 1); }
+function nextSeed() { setSeed(params.seed + 1); }
+function randomSeedAndUpdate() { setSeed(Math.floor(Math.random() * 999999) + 1); }
+function resetParameters() { params = { ...DEFAULTS, palette: [...DEFAULTS.palette] }; syncControls(); render(); }
+function downloadPNG() { saveCanvas('art-seed-' + params.seed, 'png'); }
+
+document.addEventListener('keydown', (e) => {
+  if (e.target.matches('input, textarea, select')) return;
+  if (e.key === 'ArrowLeft') previousSeed();
+  if (e.key === 'ArrowRight') nextSeed();
+});
+</script>
+</body>
+</html>

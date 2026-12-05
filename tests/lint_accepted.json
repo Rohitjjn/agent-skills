@@ -1,0 +1,50 @@
+[
+  {
+    "skill": "claude-api",
+    "code": "W001",
+    "match": "SKILL.md body",
+    "reason": "Deliberately large router with a reading guide, edited daily by its maintainers; splitting it risks regressions and was left alone."
+  },
+  {
+    "skill": "claude-api",
+    "code": "W010",
+    "match": "build-report.mjs",
+    "reason": "Optional file: the docs say to use it only if it exists next to the lite builder."
+  },
+  {
+    "skill": "claude-api",
+    "code": "W010",
+    "match": "agents/",
+    "reason": "Example layout of the reader's own project, shown in onboarding walkthroughs."
+  },
+  {
+    "skill": "claude-api",
+    "code": "W010",
+    "match": "examples/fallbacks.py",
+    "reason": "Example file name in a migration walkthrough."
+  },
+  {
+    "skill": "doc-coauthoring",
+    "code": "W012",
+    "match": "no license declared",
+    "reason": "Upstream ships no license for this skill. Granting one is the copyright owner's decision, so none was added."
+  },
+  {
+    "skill": "mcp-builder",
+    "code": "W010",
+    "match": "scripts/smoke.ts",
+    "reason": "A file the guide tells the reader to create in their own server project."
+  },
+  {
+    "skill": "skill-creator",
+    "code": "W010",
+    "match": "evals/evals.json",
+    "reason": "Documentation of the older eval format; the file belongs to the user's skill, not to this one."
+  },
+  {
+    "skill": "skill-creator",
+    "code": "W010",
+    "match": "evals/files/sample1.pdf",
+    "reason": "Example path inside the older-format documentation."
+  }
+]

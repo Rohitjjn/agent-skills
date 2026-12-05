@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: co-author-a-design-doc
+expected_outcome: |
+  Offers the structured workflow (context gathering, refinement and structure, reader testing), asks for the context it needs, and does not dump a full document before understanding the situation.

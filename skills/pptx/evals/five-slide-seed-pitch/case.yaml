@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: five-slide-seed-pitch
+expected_outcome: |
+  pitch.pptx has five slides covering those topics with the given numbers, no placeholder text, no text overflowing its box, and a look that follows a chosen identity.

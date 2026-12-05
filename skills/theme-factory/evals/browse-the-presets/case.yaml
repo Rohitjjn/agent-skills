@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: browse-the-presets
+expected_outcome: |
+  Shows the preset showcase and lists the presets so the user can choose, then waits for the choice instead of applying one.

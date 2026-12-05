@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: streaming-with-a-tool-call
+expected_outcome: |
+  A working script using the current SDK patterns from the skill: streaming, a tool definition, handling the tool_use block, returning a tool_result and continuing. It uses a current model id from the skill, not a retired one.

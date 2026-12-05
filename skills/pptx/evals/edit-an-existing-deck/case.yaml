@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: edit-an-existing-deck
+expected_outcome: |
+  quarterly_v2.pptx has the new date, a new final slide, and the other slides unchanged.
+context:
+  scaffold_script: place-files.sh

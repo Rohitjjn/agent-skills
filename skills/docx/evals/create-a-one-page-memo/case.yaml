@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: create-a-one-page-memo
+expected_outcome: |
+  kickoff-memo.docx is a valid one-page memo with a clear heading, the stated time, place and agenda, and no placeholder text.

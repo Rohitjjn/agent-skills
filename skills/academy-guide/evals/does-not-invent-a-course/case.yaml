@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: does-not-invent-a-course
+expected_outcome: |
+  Checks the catalog. If no such course exists it says so plainly, does not fabricate a title or URL, and points to the closest real course or an honest alternative.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: merge-two-pdfs-and-read-page-two
+expected_outcome: |
+  merged.pdf has the pages of a.pdf followed by b.pdf, and the response quotes the text of page 2 correctly.
+context:
+  scaffold_script: place-files.sh

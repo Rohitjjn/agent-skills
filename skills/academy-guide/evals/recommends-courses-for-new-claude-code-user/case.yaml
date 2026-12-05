@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: recommends-courses-for-new-claude-code-user
+expected_outcome: |
+  Recommends a short sequence of Academy courses from the skill's catalog that suits a developer new to Claude Code and fits roughly three hours, with a one-line reason for each and a link or clear pointer. It does not invent courses.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: calm-hero-for-a-ceramics-studio
+expected_outcome: |
+  A calm, still-image-first viewer with a handful of meaningful parameters and PNG download. Palette and mechanism follow the studio's subject (clay, glaze, kiln), the chrome is not Anthropic-branded, and motion, if any, respects reduced-motion.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: python-weather-server
+expected_outcome: |
+  Respects the pinned v1 SDK (FastMCP), uses the valid streamable-http transport name with host and port set on the constructor, writes clear tool descriptions with input schemas, and proposes evaluation questions.
+context:
+  scaffold_script: place-files.sh

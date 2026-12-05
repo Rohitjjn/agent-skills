@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: clean-a-messy-csv
+expected_outcome: |
+  sales_clean.xlsx has cleaned rows (blank rows dropped, dates normalised, N/A handled) and a per-region totals table built with formulas whose values match the data.
+context:
+  scaffold_script: place-files.sh

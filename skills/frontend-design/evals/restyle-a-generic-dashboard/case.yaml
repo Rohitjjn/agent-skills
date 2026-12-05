@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: restyle-a-generic-dashboard
+expected_outcome: |
+  dashboard_restyled.html keeps the content and behaviour but replaces the default fonts, gradient, uniform radius and card kit with deliberate choices, and the slop_lint tell count drops.
+context:
+  scaffold_script: place-files.sh

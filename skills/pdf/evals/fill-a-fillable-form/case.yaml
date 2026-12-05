@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fill-a-fillable-form
+expected_outcome: |
+  filled.pdf has the name field set to Asha Rao and the agree checkbox checked, and still opens as a form.
+context:
+  scaffold_script: place-files.sh

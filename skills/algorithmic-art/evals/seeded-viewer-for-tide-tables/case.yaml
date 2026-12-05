@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: seeded-viewer-for-tide-tables
+expected_outcome: |
+  Produces a short algorithmic philosophy (.md) and one self-contained HTML viewer built from the skill's template: seed navigation, parameter controls, Regenerate/Reset/Download PNG. The same seed gives the same picture. The mechanism is chosen for the idea and the interface colours come from the piece's own identity.

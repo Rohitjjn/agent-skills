@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-a-skill-that-never-triggers
+expected_outcome: |
+  Rewrites the description to say what the skill does and when to use it, with realistic trigger phrasing, within 1024 characters, and leaves the rest of the skill intact.
+context:
+  scaffold_script: place-files.sh

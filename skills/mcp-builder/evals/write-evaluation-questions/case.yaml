@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: write-evaluation-questions
+expected_outcome: |
+  Ten read-only, independent, verifiable, multi-step questions in the evaluation XML format, each with a single checkable answer that the model cannot guess.
+context:
+  scaffold_script: place-files.sh

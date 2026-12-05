@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: respects-a-no-questions-request
+expected_outcome: |
+  Writes the memo directly in plain language, does not force the three-stage workflow, and does not invent logistics it wasn't told.

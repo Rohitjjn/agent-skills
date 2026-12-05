@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: poster-for-a-night-market
+expected_outcome: |
+  A written design philosophy (.md) and one finished PNG. A register was chosen on purpose, the palette is small and named, text is sparse, nothing touches the edges by accident, and the render was checked.

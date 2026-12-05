@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: weekly-3p-update
+expected_outcome: |
+  A 3P update in the company format: the three headings, the facts given, the single emoji the format asks for, no invented metrics.

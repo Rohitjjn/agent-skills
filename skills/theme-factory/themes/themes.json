@@ -1,0 +1,268 @@
+{
+  "_comment": "Role-tagged index of the bundled presets. Colours match themes/*.md; text colours are adjusted where the preset's own pair failed WCAG AA.",
+  "themes": [
+    {
+      "slug": "arctic-frost",
+      "name": "Arctic Frost",
+      "palette": {
+        "Ice Blue": "#d4e4f7",
+        "Steel Blue": "#4a6fa5",
+        "Silver": "#c0c0c0",
+        "Crisp White": "#fafafa"
+      },
+      "fonts": {
+        "headers": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "roles": {
+        "bg": "#fafafa",
+        "text": "#4a6fa5",
+        "accent": "#4a6fa5",
+        "accent_text": "#fafafa"
+      },
+      "contrast": {
+        "text_on_bg": 4.9,
+        "accent_text_on_accent": 4.9
+      },
+      "notes": []
+    },
+    {
+      "slug": "botanical-garden",
+      "name": "Botanical Garden",
+      "palette": {
+        "Fern Green": "#4a7c59",
+        "Marigold": "#f9a620",
+        "Terracotta": "#b7472a",
+        "Cream": "#f5f3ed"
+      },
+      "fonts": {
+        "headers": "DejaVu Serif Bold",
+        "body": "DejaVu Sans"
+      },
+      "roles": {
+        "bg": "#f5f3ed",
+        "text": "#487957",
+        "accent": "#f9a620",
+        "accent_text": "#487957"
+      },
+      "contrast": {
+        "text_on_bg": 4.56,
+        "accent_text_on_accent": 2.53
+      },
+      "notes": [
+        "Fern Green #4a7c59 is 4.4:1 on Cream: use #487957 for body text; keep #4a7c59 for large headings",
+        "Marigold fills hold only large or bold labels (2.5:1)"
+      ]
+    },
+    {
+      "slug": "desert-rose",
+      "name": "Desert Rose",
+      "palette": {
+        "Dusty Rose": "#d4a5a5",
+        "Clay": "#b87d6d",
+        "Sand": "#e8d5c4",
+        "Deep Burgundy": "#5d2e46"
+      },
+      "fonts": {
+        "headers": "FreeSans Bold",
+        "body": "FreeSans"
+      },
+      "roles": {
+        "bg": "#e8d5c4",
+        "text": "#5d2e46",
+        "accent": "#b87d6d",
+        "accent_text": "#5d2e46"
+      },
+      "contrast": {
+        "text_on_bg": 7.58,
+        "accent_text_on_accent": 3.18
+      },
+      "notes": [
+        "Clay fills hold only large or bold labels (3.2:1)"
+      ]
+    },
+    {
+      "slug": "forest-canopy",
+      "name": "Forest Canopy",
+      "palette": {
+        "Forest Green": "#2d4a2b",
+        "Sage": "#7d8471",
+        "Olive": "#a4ac86",
+        "Ivory": "#faf9f6"
+      },
+      "fonts": {
+        "headers": "FreeSerif Bold",
+        "body": "FreeSans"
+      },
+      "roles": {
+        "bg": "#faf9f6",
+        "text": "#2d4a2b",
+        "accent": "#7d8471",
+        "accent_text": "#faf9f6"
+      },
+      "contrast": {
+        "text_on_bg": 9.38,
+        "accent_text_on_accent": 3.69
+      },
+      "notes": [
+        "Sage fills hold only large or bold labels (3.7:1)"
+      ]
+    },
+    {
+      "slug": "golden-hour",
+      "name": "Golden Hour",
+      "palette": {
+        "Mustard Yellow": "#f4a900",
+        "Faded Rose": "#c1666b",
+        "Warm Beige": "#d4b896",
+        "Chocolate Brown": "#4a403a"
+      },
+      "fonts": {
+        "headers": "FreeSans Bold",
+        "body": "FreeSans"
+      },
+      "roles": {
+        "bg": "#d4b896",
+        "text": "#4a403a",
+        "accent": "#f4a900",
+        "accent_text": "#4a403a"
+      },
+      "contrast": {
+        "text_on_bg": 5.32,
+        "accent_text_on_accent": 5.04
+      },
+      "notes": []
+    },
+    {
+      "slug": "midnight-galaxy",
+      "name": "Midnight Galaxy",
+      "palette": {
+        "Deep Purple": "#2b1e3e",
+        "Cosmic Blue": "#4a4e8f",
+        "Lavender": "#a490c2",
+        "Lavender Mist": "#e6e6fa"
+      },
+      "fonts": {
+        "headers": "FreeSans Bold",
+        "body": "FreeSans"
+      },
+      "roles": {
+        "bg": "#2b1e3e",
+        "text": "#e6e6fa",
+        "accent": "#a490c2",
+        "accent_text": "#2b1e3e"
+      },
+      "contrast": {
+        "text_on_bg": 12.57,
+        "accent_text_on_accent": 5.41
+      },
+      "notes": []
+    },
+    {
+      "slug": "modern-minimalist",
+      "name": "Modern Minimalist",
+      "palette": {
+        "Charcoal": "#36454f",
+        "Slate Gray": "#708090",
+        "Light Gray": "#d3d3d3",
+        "White": "#ffffff"
+      },
+      "fonts": {
+        "headers": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "roles": {
+        "bg": "#ffffff",
+        "text": "#36454f",
+        "accent": "#708090",
+        "accent_text": "#ffffff"
+      },
+      "contrast": {
+        "text_on_bg": 9.9,
+        "accent_text_on_accent": 4.05
+      },
+      "notes": [
+        "Slate Gray fills hold only large or bold labels (4.1:1)"
+      ]
+    },
+    {
+      "slug": "ocean-depths",
+      "name": "Ocean Depths",
+      "palette": {
+        "Deep Navy": "#1a2332",
+        "Teal": "#2d8b8b",
+        "Seafoam": "#a8dadc",
+        "Cream": "#f1faee"
+      },
+      "fonts": {
+        "headers": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "roles": {
+        "bg": "#1a2332",
+        "text": "#f1faee",
+        "accent": "#2d8b8b",
+        "accent_text": "#1a2332"
+      },
+      "contrast": {
+        "text_on_bg": 14.77,
+        "accent_text_on_accent": 3.89
+      },
+      "notes": [
+        "Teal fills hold only large or bold labels (3.9:1)"
+      ]
+    },
+    {
+      "slug": "sunset-boulevard",
+      "name": "Sunset Boulevard",
+      "palette": {
+        "Burnt Orange": "#e76f51",
+        "Coral": "#f4a261",
+        "Warm Sand": "#e9c46a",
+        "Deep Teal": "#264653"
+      },
+      "fonts": {
+        "headers": "DejaVu Serif Bold",
+        "body": "DejaVu Sans"
+      },
+      "roles": {
+        "bg": "#264653",
+        "text": "#e9c46a",
+        "accent": "#e76f51",
+        "accent_text": "#264653"
+      },
+      "contrast": {
+        "text_on_bg": 6.03,
+        "accent_text_on_accent": 3.26
+      },
+      "notes": [
+        "Burnt Orange fills hold only large or bold labels (3.3:1)"
+      ]
+    },
+    {
+      "slug": "tech-innovation",
+      "name": "Tech Innovation",
+      "palette": {
+        "Electric Blue": "#0066ff",
+        "Neon Cyan": "#00ffff",
+        "Dark Gray": "#1e1e1e",
+        "White": "#ffffff"
+      },
+      "fonts": {
+        "headers": "DejaVu Sans Bold",
+        "body": "DejaVu Sans"
+      },
+      "roles": {
+        "bg": "#1e1e1e",
+        "text": "#ffffff",
+        "accent": "#0066ff",
+        "accent_text": "#ffffff"
+      },
+      "contrast": {
+        "text_on_bg": 16.67,
+        "accent_text_on_accent": 4.83
+      },
+      "notes": []
+    }
+  ]
+}

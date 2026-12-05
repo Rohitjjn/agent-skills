@@ -1,0 +1,19 @@
+/* Anthropic brand tokens. Load the fonts with the <link> below or self-host them.
+   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"> */
+:root {
+  --brand-dark: #141413;
+  --brand-light: #faf9f5;
+  --brand-mid-gray: #b0aea5;
+  --brand-light-gray: #e8e6dc;
+  --brand-orange: #d97757;
+  --brand-blue: #6a9bcc;
+  --brand-green: #788c5d;
+  --font-heading: "Poppins", Arial, sans-serif;
+  --font-body: "Lora", Georgia, serif;
+  /* text on each fill: Dark on every accent; the orange/Light pair is under 3:1 */
+  --on-orange: var(--brand-dark);
+  --on-blue: var(--brand-dark);
+  --on-green: var(--brand-dark);
+}
+body { background: var(--brand-light); color: var(--brand-dark); font-family: var(--font-body); }
+h1, h2, h3, h4 { font-family: var(--font-heading); }

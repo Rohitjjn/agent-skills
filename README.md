@@ -1,74 +1,102 @@
-# Agent Skills
+> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io).
 
-Reusable, modular instructions for coding agents. Each skill lives under skills/<name>/ and is discovered through its SKILL.md.
+[![skills.sh](https://skills.sh/b/anthropics/skills)](https://skills.sh/anthropics/skills)
 
-## Available skills
+# Skills
+Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's creating documents with your company's brand guidelines, analyzing data using your organization's specific workflows, or automating personal tasks.
 
-| Skill | Purpose |
-|---|---|
-| frontend-designer | Design, architect, implement, and verify distinctive marketing sites and product interfaces. |
+For more information, check out:
+- [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills)
+- [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)
+- [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)
+- [Equipping agents for the real world with Agent Skills](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 
-## Frontend Designer v3
+# About This Repository
 
-This is an extensive, Apache-2.0-attributed derivative of Anthropic's frontend-design skill, expanded with:
-- visual direction and subject-specific design method;
-- product interface architecture for dashboards and multi-screen apps;
-- interaction contracts, state coverage, and interface writing;
-- frontend engineering and maintainability guidance;
-- role-based design review council (real subagents when available, clearly labelled reasoning passes otherwise);
-- responsive, accessibility, visual, and functional QA;
-- screenshot tooling and controlled evaluation prompts.
+This repository contains skills that demonstrate what's possible with Claude's skills system. These skills range from creative applications (art, music, design) to technical tasks (testing web apps, MCP server generation) to enterprise workflows (communications, branding, etc.).
 
-The skill deliberately avoids a rigid design formula. It does not require arbitrary numbers of colours, cards, effects, or creative elements. The user's brief, user job, coherence, and quality floor govern decisions.
+Each skill is self-contained in its own folder with a `SKILL.md` file containing the instructions and metadata that Claude uses. Browse through these skills to get inspiration for your own skills or to understand different patterns and approaches.
 
-## Repository layout
+Many skills in this repo are open source (Apache 2.0). We've also included the document creation & editing skills that power [Claude's document capabilities](https://www.anthropic.com/news/create-files) under the hood in the [`skills/docx`](./skills/docx), [`skills/pdf`](./skills/pdf), [`skills/pptx`](./skills/pptx), and [`skills/xlsx`](./skills/xlsx) subfolders. These are also open source (Apache 2.0), and we wanted to share them with developers as a reference for more complex skills that are actively used in a production AI application.
 
-skills/frontend-designer/
-- SKILL.md
-- NOTICE.md
-- LICENSE.txt
-- references/
-  - anti-generic.md
-  - creativity.md
-  - design-direction.md
-  - frontend-engineering.md
-  - interaction-systems.md
-  - product-interfaces.md
-  - quality-review.md
-  - review-council.md
-- scripts/screenshot.mjs
-- tests/evaluation.md
-- tests/prompts.md
+## Disclaimer
 
-## Install
+**These skills are provided for demonstration and educational purposes only.** While some of these capabilities may be available in Claude, the implementations and behaviors you receive from Claude may differ from what is shown in these skills. These skills are meant to illustrate patterns and possibilities. Always test skills thoroughly in your own environment before relying on them for critical tasks.
 
-    git clone https://github.com/Rohitjjn/agent-skills.git
-    cd agent-skills
-    npm install
-    bash scripts/install.sh
+# Skill Sets
+- [./skills](./skills): Skill examples for Creative & Design, Development & Technical, Enterprise & Communication, and Document Skills
+- [./spec](./spec): The Agent Skills specification
+- [./template](./template): Skill template
 
-To install into one custom agent discovery directory:
+# Try in Claude Code, Claude.ai, and the API
 
-    bash scripts/install.sh --target "$HOME/.cursor/skills"
+## Claude Code
+You can register this repository as a Claude Code Plugin marketplace by running the following command in Claude Code:
+```
+/plugin marketplace add anthropics/skills
+```
 
-The installer links skill directories containing SKILL.md into Claude Code and OpenCode by default. Existing destinations are left untouched.
+Then, to install a specific set of skills:
+1. Select `Browse and install plugins`
+2. Select `anthropic-agent-skills`
+3. Select `document-skills` or `example-skills`
+4. Select `Install now`
 
-## Screenshot verification
+Alternatively, directly install either Plugin via:
+```
+/plugin install document-skills@anthropic-agent-skills
+/plugin install example-skills@anthropic-agent-skills
+```
 
-Install Chromium once:
+After installing the plugin, you can use the skill by just mentioning it. For instance, if you install the `document-skills` plugin from the marketplace, you can ask Claude Code to do something like: "Use the PDF skill to extract the form fields from `path/to/some-file.pdf`"
 
-    npx playwright install chromium
+## Claude.ai
 
-Capture fold and full-page screenshots at mobile, tablet, and desktop sizes:
+These example skills are all already available to paid plans in Claude.ai. 
 
-    node skills/frontend-designer/scripts/screenshot.mjs http://localhost:5173 --label review
+To use any skill from this repository or upload custom skills, follow the instructions in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude#h_a4222fa77b).
 
-The script writes screenshots and a JSON heuristic report. Use --strict to fail on JavaScript errors or horizontal overflow. The report does not calculate colour contrast, certify WCAG conformance, or replace manual visual and interaction review.
+## Claude API
 
-## Controlled skill evaluation
+You can use Anthropic's pre-built skills, and upload custom skills, via the Claude API. See the [Skills API Quickstart](https://docs.claude.com/en/api/skills-guide#creating-a-skill) for more.
 
-See skills/frontend-designer/tests/prompts.md and evaluation.md. Compare skills in fresh workspaces with the same model, tools, budget, and prompt. Record immutable skill commits, confirm skill loading, score blind where practical, and run at least three trials before claiming a consistent winner.
+# Tests
 
-## Attribution
+`python tests/run_all.py` lints every skill (frontmatter, links, script syntax, stale model ids, shouting, size) and then runs functional tests on the bundled scripts: Office and PDF files through their validators, the design and theme tools, the GIF and server helpers, the generative-art viewer in headless Chromium, and the MCP scripts against both Python SDK lines. A test that needs a tool you don't have is reported as skipped, never as passed. `RUN_SLOW=1` adds a real React artifact build.
 
-The frontend-design foundation is derived from Anthropic's Apache-2.0-licensed skill. See skills/frontend-designer/NOTICE.md and LICENSE.txt. This project is an independent derivative, not an official Anthropic product or endorsement.
+Every skill also carries test prompts in `evals/` in the case-folder format that `claude plugin eval` reads. Those run real model sessions, so they are not part of `run_all.py`. `UPGRADE_NOTES.md` records what the last upgrade changed and how each change was checked.
+
+# Creating a Basic Skill
+
+Skills are simple to create - just a folder with a `SKILL.md` file containing YAML frontmatter and instructions. You can use the **template-skill** in this repository as a starting point:
+
+```markdown
+---
+name: my-skill-name
+description: A clear description of what this skill does and when to use it
+---
+
+# My Skill Name
+
+[Add your instructions here that Claude will follow when this skill is active]
+
+## Examples
+- Example usage 1
+- Example usage 2
+
+## Guidelines
+- Guideline 1
+- Guideline 2
+```
+
+The frontmatter requires only two fields:
+- `name` - A unique identifier for your skill (lowercase, hyphens for spaces)
+- `description` - A complete description of what the skill does and when to use it
+
+The markdown content below contains the instructions, examples, and guidelines that Claude will follow. For more details, see [How to create custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills).
+
+# Partner Skills
+
+Skills are a great way to teach Claude how to get better at using specific pieces of software. As we see awesome example skills from partners, we may highlight some of them here:
+
+- **Notion** - [Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)

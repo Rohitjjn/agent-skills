@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: rocket-launch-emoji
+expected_outcome: |
+  rocket.gif is a valid Slack emoji: 128x128, under 128 KB, loops, reads at 32 px, and doesn't strobe.

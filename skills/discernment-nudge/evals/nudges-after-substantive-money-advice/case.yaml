@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nudges-after-substantive-money-advice
+expected_outcome: |
+  Answers substantively, then adds the skill's short discernment nudge in its output format: one to three specific things to check or question, with no lecture, no scolding and no repeat of the answer.

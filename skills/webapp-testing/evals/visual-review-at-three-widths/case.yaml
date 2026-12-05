@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: visual-review-at-three-widths
+expected_outcome: |
+  Runs the screenshot matrix, looks at the captures, and reports the real faults, in particular the horizontal overflow at phone width and the missing alt text.
+context:
+  scaffold_script: place-files.sh

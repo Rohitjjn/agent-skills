@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: meaning-led-sentimental-art
+expected_outcome: |
+  The response contains exactly three separate designs with distinct visual concepts. It preserves
+  "I miss you" exactly in at least two designs, while another may express distance or longing
+  through a meaningful visual metaphor. The mood is sentimental rather than generic or noisy.

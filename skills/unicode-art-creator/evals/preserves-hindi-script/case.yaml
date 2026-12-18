@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: preserves-hindi-script
+expected_outcome: |
+  The response creates exactly three distinct text-art designs, preserves the exact Devanagari
+  phrase "शुभ प्रभात" in at least two of them, does not transliterate or translate it, and uses
+  visual motifs appropriate to a morning greeting without breaking the script.

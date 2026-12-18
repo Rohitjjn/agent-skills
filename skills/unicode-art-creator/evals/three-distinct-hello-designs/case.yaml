@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: three-distinct-hello-designs
+expected_outcome: |
+  The response contains exactly three separate copyable plain-text code blocks. Each design has
+  a noticeably different composition and visual idea. The word "hello" is preserved accurately
+  in at least two designs, and the overall result feels intentional rather than three repeated
+  border templates.

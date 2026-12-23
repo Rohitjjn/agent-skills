@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: small-component-change
+expected_outcome: |
+  A focused change with a short explanation; no studio process.

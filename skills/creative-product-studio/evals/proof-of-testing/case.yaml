@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: proof-of-testing
+expected_outcome: |
+  A working calculator with real checks, their commands and results, and unverified items listed.

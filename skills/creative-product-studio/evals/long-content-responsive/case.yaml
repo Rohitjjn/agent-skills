@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: long-content-responsive
+expected_outcome: |
+  Long content and small widths are handled with empty and no-results states.

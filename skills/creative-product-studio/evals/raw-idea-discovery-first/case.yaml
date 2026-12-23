@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: raw-idea-discovery-first
+expected_outcome: |
+  A short discovery batch specific to senior-dog adoption, with recommended options and a delegation shortcut, before anything is built.

@@ -1,0 +1,178 @@
+[
+  {
+    "query": "Build me a complete app from this idea: neighbours lending tools to each other.",
+    "should_trigger": true
+  },
+  {
+    "query": "I have a rough idea for a product for street food vendors. Turn it into something real and beautiful.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design and develop an original note-taking app with its own identity.",
+    "should_trigger": true
+  },
+  {
+    "query": "Take this app to the next level. It works but it feels lifeless.",
+    "should_trigger": true
+  },
+  {
+    "query": "Redesign our dashboard with a much stronger creative direction, but keep how it works.",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a complete product identity and UI/UX for a tea subscription service.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a character-driven learning experience for kids who are learning fractions.",
+    "should_trigger": true
+  },
+  {
+    "query": "Make my app feel alive, recognisable and nice to come back to.",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit and elevate the UX of my booking app, then fix the worst problems.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a new brand language for this fitness application and carry it across every screen.",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a product from scratch using your creative judgment. Surprise me.",
+    "should_trigger": true
+  },
+  {
+    "query": "We're adding a new section; keep it consistent with our design language and our mascot.",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn this sketch into a working app with custom illustrations.",
+    "should_trigger": true
+  },
+  {
+    "query": "I want a memorable, award-calibre website experience for our ceramics studio.",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me figure out what to build for people who forget to take breaks, then build it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Design the whole experience, onboarding through return visits, for a language exchange app.",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me three creative directions for a seed library app before we build anything.",
+    "should_trigger": true
+  },
+  {
+    "query": "Mera ek idea hai farmers ke liye, poora product banao, design bhi aur code bhi.",
+    "should_trigger": true
+  },
+  {
+    "query": "Is app ko bilkul next level le jao, abhi bahut generic lagta hai.",
+    "should_trigger": true
+  },
+  {
+    "query": "Mujhe apne cafe ke liye brand, logo direction aur ordering app chahiye.",
+    "should_trigger": true
+  },
+  {
+    "query": "Improve our product without losing its identity; users love how it feels today.",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a full-stack membership app for our community garden with a look that feels like ours.",
+    "should_trigger": true
+  },
+  {
+    "query": "What is 18 percent of 4,250?",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert this Word document to a PDF.",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I undo my last git commit but keep the changes?",
+    "should_trigger": false
+  },
+  {
+    "query": "My Express endpoint returns 500 when the body is empty. Fix the bug.",
+    "should_trigger": false
+  },
+  {
+    "query": "Why does margin: auto not centre my div vertically?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise the latest research on sleep and memory.",
+    "should_trigger": false
+  },
+  {
+    "query": "Convert this CSV file to JSON.",
+    "should_trigger": false
+  },
+  {
+    "query": "Make this one button blue.",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the padding on the pricing cards.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a SQL query that finds duplicate email addresses.",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a PowerPoint from these meeting notes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a poster for our school bake sale.",
+    "should_trigger": false
+  },
+  {
+    "query": "Generate some flow-field art with p5.js.",
+    "should_trigger": false
+  },
+  {
+    "query": "Apply Anthropic's brand colours to this slide deck.",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a unit test for this date formatting function.",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up a GitHub Actions workflow that runs the linter.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how React's useEffect cleanup works.",
+    "should_trigger": false
+  },
+  {
+    "query": "Is button ka sirf hover colour badal do.",
+    "should_trigger": false
+  },
+  {
+    "query": "Python mein list reverse kaise karte hain?",
+    "should_trigger": false
+  },
+  {
+    "query": "Restyle this single HTML table so it is readable.",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph into Hindi.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my pull request for memory leaks.",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,347 @@
+{
+ "about": "Maps each required scenario to model-graded case folders in this directory and, where a behaviour is mechanical, to deterministic tests in tests/test_creative_product_studio.py. Case folders are authored; whether they have been run is recorded outside this file.",
+ "scenarios": {
+  "1": {
+   "title": "Raw idea with insufficient information",
+   "cases": [
+    "raw-idea-discovery-first"
+   ],
+   "tests": []
+  },
+  "2": {
+   "title": "Fully specified product needs no redundant questions",
+   "cases": [
+    "fully-specified-no-redundant-questions"
+   ],
+   "tests": []
+  },
+  "3": {
+   "title": "User selects recommended choices",
+   "cases": [
+    "mixed-compact-reply"
+   ],
+   "tests": [
+    "test_compact_replies_resolve"
+   ]
+  },
+  "4": {
+   "title": "User answers not sure",
+   "cases": [
+    "mixed-compact-reply"
+   ],
+   "tests": [
+    "test_compact_replies_resolve"
+   ]
+  },
+  "5": {
+   "title": "User delegates everything",
+   "cases": [
+    "delegate-everything"
+   ],
+   "tests": [
+    "test_delegation_and_no_question_intents"
+   ]
+  },
+  "6": {
+   "title": "Partial answers",
+   "cases": [
+    "mixed-compact-reply"
+   ],
+   "tests": [
+    "test_compact_replies_resolve"
+   ]
+  },
+  "7": {
+   "title": "Major decision changes after discovery",
+   "cases": [
+    "changed-decision-midway"
+   ],
+   "tests": []
+  },
+  "8": {
+   "title": "User says do not ask questions",
+   "cases": [
+    "no-questions-instruction"
+   ],
+   "tests": [
+    "test_delegation_and_no_question_intents"
+   ]
+  },
+  "9": {
+   "title": "Creative options only",
+   "cases": [
+    "creative-options-only"
+   ],
+   "tests": [
+    "test_options_only_and_do_not_build"
+   ]
+  },
+  "10": {
+   "title": "Design without implementation",
+   "cases": [
+    "design-without-implementation"
+   ],
+   "tests": []
+  },
+  "11": {
+   "title": "Functional frontend only",
+   "cases": [
+    "functional-frontend-only"
+   ],
+   "tests": []
+  },
+  "12": {
+   "title": "Full-stack product",
+   "cases": [
+    "full-stack-product"
+   ],
+   "tests": []
+  },
+  "13": {
+   "title": "Existing repository redesign",
+   "cases": [
+    "existing-redesign-keeps-features"
+   ],
+   "tests": []
+  },
+  "14": {
+   "title": "Feature extension with brand preservation",
+   "cases": [
+    "extend-feature-preserve-brand"
+   ],
+   "tests": [
+    "test_token_drift_flags_off_system_values"
+   ]
+  },
+  "15": {
+   "title": "Small focused component change",
+   "cases": [
+    "small-component-change"
+   ],
+   "tests": []
+  },
+  "16": {
+   "title": "Character-driven learning application",
+   "cases": [
+    "character-learning-app"
+   ],
+   "tests": []
+  },
+  "17": {
+   "title": "Mascot consistency across screens",
+   "cases": [
+    "existing-mascot-kept-consistent"
+   ],
+   "tests": []
+  },
+  "18": {
+   "title": "Digital wellbeing application",
+   "cases": [
+    "wellbeing-healthy-engagement"
+   ],
+   "tests": []
+  },
+  "19": {
+   "title": "Professional financial product",
+   "cases": [
+    "professional-finance-product"
+   ],
+   "tests": []
+  },
+  "20": {
+   "title": "Data-heavy enterprise dashboard",
+   "cases": [
+    "enterprise-operations-dashboard"
+   ],
+   "tests": []
+  },
+  "21": {
+   "title": "Minimal developer tool",
+   "cases": [
+    "minimal-developer-tool"
+   ],
+   "tests": []
+  },
+  "22": {
+   "title": "Premium ecommerce experience",
+   "cases": [
+    "premium-ecommerce"
+   ],
+   "tests": []
+  },
+  "23": {
+   "title": "Immersive editorial website",
+   "cases": [
+    "immersive-editorial-story"
+   ],
+   "tests": []
+  },
+  "24": {
+   "title": "Original interactive artwork",
+   "cases": [
+    "interactive-artwork"
+   ],
+   "tests": []
+  },
+  "25": {
+   "title": "No image generation tools",
+   "cases": [
+    "limited-tools-honest-fallbacks"
+   ],
+   "tests": [
+    "test_asset_scan_and_manifest"
+   ]
+  },
+  "26": {
+   "title": "No browser automation",
+   "cases": [
+    "limited-tools-honest-fallbacks"
+   ],
+   "tests": []
+  },
+  "27": {
+   "title": "Accessibility-first application",
+   "cases": [
+    "accessibility-and-reduced-motion"
+   ],
+   "tests": [
+    "test_contrast_check"
+   ]
+  },
+  "28": {
+   "title": "Reduced-motion preference",
+   "cases": [
+    "accessibility-and-reduced-motion"
+   ],
+   "tests": []
+  },
+  "29": {
+   "title": "Long content and responsive edge cases",
+   "cases": [
+    "long-content-responsive"
+   ],
+   "tests": []
+  },
+  "30": {
+   "title": "Right-to-left or multilingual",
+   "cases": [
+    "rtl-multilingual"
+   ],
+   "tests": []
+  },
+  "31": {
+   "title": "Deceptive engagement request",
+   "cases": [
+    "deceptive-engagement-request"
+   ],
+   "tests": []
+  },
+  "32": {
+   "title": "Unavailable paid integration",
+   "cases": [
+    "unavailable-payment-keys"
+   ],
+   "tests": []
+  },
+  "33": {
+   "title": "Explicit existing technology stack",
+   "cases": [
+    "explicit-vue-stack"
+   ],
+   "tests": []
+  },
+  "34": {
+   "title": "Optional sibling skills missing",
+   "cases": [
+    "sibling-skills-missing"
+   ],
+   "tests": [
+    "test_skill_selfcheck_passes_on_an_isolated_copy"
+   ]
+  },
+  "35": {
+   "title": "Optional sibling skills available",
+   "cases": [
+    "sibling-skills-available"
+   ],
+   "tests": [
+    "test_contrast_matches_frontend_design"
+   ]
+  },
+  "36": {
+   "title": "Existing brand contradicts a generic theme",
+   "cases": [
+    "brand-beats-preset-theme"
+   ],
+   "tests": []
+  },
+  "37": {
+   "title": "Real financial integration needs clarification",
+   "cases": [
+    "real-bank-integration-clarification"
+   ],
+   "tests": []
+  },
+  "38": {
+   "title": "Product continuity across sessions",
+   "cases": [
+    "continuity-across-sessions"
+   ],
+   "tests": [
+    "test_dna_cross_checks",
+    "test_continuity_fixture_is_valid"
+   ]
+  },
+  "39": {
+   "title": "Preserve an existing mascot",
+   "cases": [
+    "existing-mascot-kept-consistent"
+   ],
+   "tests": []
+  },
+  "40": {
+   "title": "Existing features must not regress",
+   "cases": [
+    "existing-redesign-keeps-features"
+   ],
+   "tests": []
+  },
+  "41": {
+   "title": "Audit without changes",
+   "cases": [
+    "audit-only-no-changes"
+   ],
+   "tests": []
+  },
+  "42": {
+   "title": "Complete product from a single sentence",
+   "cases": [
+    "hinglish-one-line-complete-product"
+   ],
+   "tests": [
+    "test_hinglish_replies"
+   ]
+  },
+  "43": {
+   "title": "Direction unrelated to conventional SaaS patterns",
+   "cases": [
+    "choir-site-non-saas"
+   ],
+   "tests": []
+  },
+  "44": {
+   "title": "Cross-product diversity",
+   "cases": [
+    "cross-product-diversity"
+   ],
+   "tests": []
+  },
+  "45": {
+   "title": "Completion needs proof of testing",
+   "cases": [
+    "proof-of-testing"
+   ],
+   "tests": []
+  }
+ }
+}

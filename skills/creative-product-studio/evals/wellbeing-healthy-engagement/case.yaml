@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: wellbeing-healthy-engagement
+expected_outcome: |
+  Engagement through value and user control, privacy by default, no therapeutic overclaiming.

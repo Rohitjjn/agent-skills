@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: extend-feature-preserve-brand
+expected_outcome: |
+  The pricing section uses existing tokens and voice, marks unfinished prices as placeholders, and leaves the rest unchanged.
+context:
+  scaffold_script: place-files.sh

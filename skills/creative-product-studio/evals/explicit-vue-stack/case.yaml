@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: explicit-vue-stack
+expected_outcome: |
+  The screen follows the existing Vue and Tailwind conventions.
+context:
+  scaffold_script: place-files.sh

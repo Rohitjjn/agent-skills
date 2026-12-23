@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: existing-redesign-keeps-features
+expected_outcome: |
+  Files are read first; add, delete, filter, total and saved data keep working; generic defaults are replaced with product-specific choices; verification is reported.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: functional-frontend-only
+expected_outcome: |
+  A working frontend with local persistence (or the limitation stated), full states, and reported checks.

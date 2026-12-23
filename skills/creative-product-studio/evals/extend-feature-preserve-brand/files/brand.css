@@ -1,0 +1,11 @@
+:root {
+  --color-ink: #123b3a;
+  --color-sand: #f3ead9;
+  --color-teal: #1f6f6b;
+  --color-clay: #a4492f;
+  --radius: 6px;
+  --space: 16px;
+}
+body { margin: 0; font-family: Georgia, serif; color: var(--color-ink); background: var(--color-sand); }
+header, main, footer { max-width: 60rem; margin: 0 auto; padding: var(--space); }
+.button { background: var(--color-teal); color: var(--color-sand); border: 0; border-radius: var(--radius); padding: 12px var(--space); }

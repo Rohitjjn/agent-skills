@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: enterprise-operations-dashboard
+expected_outcome: |
+  A dense, scannable, question-led dashboard with states and keyboard support, no decoration.

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img"><title>Pip the snail with a lantern</title>
+<g id="body" fill="#1f2a5a"><ellipse cx="55" cy="80" rx="48" ry="12"/><rect x="84" y="48" width="8" height="30" rx="4"/><circle cx="88" cy="44" r="9"/></g>
+<g id="shell" fill="#e0a030"><circle cx="46" cy="56" r="28"/><path d="M46 56m0-16a16 16 0 1 1-16 16a10 10 0 1 1 20 0" fill="none" stroke="#1f2a5a" stroke-width="3"/></g>
+<g id="eyes" fill="#1f2a5a"><circle cx="84" cy="33" r="3"/><circle cx="94" cy="33" r="3"/></g>
+<g id="lantern" fill="#ffe08a"><circle cx="46" cy="20" r="7"/></g>
+</svg>

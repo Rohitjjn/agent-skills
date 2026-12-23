@@ -1,0 +1,71 @@
+# Discovery state for the example reading app, after one question batch and one reply.
+schema_version: "1.0"
+status: ready
+interaction: interactive
+modes: [DISCOVER, CONCEPT, BUILD]
+depth: PREMIUM
+autonomy: GUIDED
+batches_asked: 1
+language: Hinglish
+capabilities:
+  file_system: true
+  shell: true
+  browser_automation: true
+  image_generation: false
+  subagents: false
+  question_tool: false
+  network: true
+
+explicit_requirements:
+  - Hindi and English must both be first-class on every screen.
+  - Parents read alongside the child; the child is 6 to 9 years old.
+  - Must run on low-cost Android phones.
+
+known_context:
+  - fact: The user has no existing brand, logo or codebase.
+    source: conversation
+  - fact: Story text will be written by the user's team in simple Hindi and English.
+    source: conversation
+
+user_preferences:
+  - topic: feeling
+    value: calm pride, never pressure
+  - topic: platform
+    value: mobile web first
+
+delegated_decisions:
+  - area: visual direction, typography and illustration technique
+    scope: creative
+  - area: stack and component structure
+    scope: technical
+    note: Keep dependencies minimal.
+
+inferred_assumptions:
+  - statement: Most sessions happen on a shared parent phone.
+    basis: Age group and the request for parents reading alongside.
+    confidence: medium
+    reversible: true
+  - statement: Sound should start off.
+    basis: Shared phones are used in family rooms and classrooms.
+    confidence: medium
+    reversible: true
+
+recommended_choices:
+  - question: What should the first version include?
+    choice: Reader with three stories, a progress space, offline support.
+    reason: It completes the core loop without needing accounts or a content backend.
+
+unresolved_blockers: []
+
+non_goals:
+  - Accounts for children.
+  - Teacher or school dashboards in the first version.
+  - Speech recognition scoring.
+
+constraints:
+  - No child personal data collected or sent to third parties.
+  - No advertising.
+
+requested_deliverables:
+  - Working installable web app (frontend, local data).
+  - Product DNA and design tokens for later sessions.

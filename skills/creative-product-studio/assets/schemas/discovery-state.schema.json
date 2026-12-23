@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "creative-product-studio/discovery-state.schema.json",
+  "title": "Creative Product Studio discovery state",
+  "description": "A compact record of what is known, decided, delegated and still open while discovering a product. Keep it free of personal or sensitive data. Written as YAML or JSON.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "interaction", "modes", "depth", "autonomy"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "status": {"enum": ["gathering", "ready", "building", "paused", "done"]},
+    "interaction": {"enum": ["interactive", "non-interactive"]},
+    "modes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"enum": ["DISCOVER", "CONCEPT", "STRATEGY", "BRAND", "ART_DIRECTION", "CHARACTER", "DESIGN", "PROTOTYPE", "FRONTEND", "FULLSTACK", "BUILD", "REDESIGN", "EXTEND", "AUDIT", "POLISH", "OPTIMIZE", "MAINTAIN", "AUTO"]}
+    },
+    "depth": {"enum": ["QUICK", "STANDARD", "PREMIUM", "SIGNATURE", "STUDIO", "AUTO"]},
+    "autonomy": {"enum": ["STRICT", "GUIDED", "CREATIVE", "STUDIO", "EXPLORATION", "AUTO"]},
+    "batches_asked": {"type": "integer", "minimum": 0, "maximum": 3, "description": "Two is the normal ceiling; a third batch only when the user invites it."},
+    "language": {"type": "string", "minLength": 1},
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file_system": {"type": "boolean"},
+        "shell": {"type": "boolean"},
+        "browser_automation": {"type": "boolean"},
+        "image_generation": {"type": "boolean"},
+        "subagents": {"type": "boolean"},
+        "question_tool": {"type": "boolean"},
+        "network": {"type": "boolean"}
+      }
+    },
+    "explicit_requirements": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "known_context": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["fact", "source"],
+        "properties": {
+          "fact": {"type": "string", "minLength": 1},
+          "source": {"enum": ["conversation", "attachment", "project", "tool"]}
+        }
+      }
+    },
+    "user_preferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic", "value"],
+        "properties": {"topic": {"type": "string", "minLength": 1}, "value": {"type": "string", "minLength": 1}}
+      }
+    },
+    "delegated_decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["area", "scope"],
+        "properties": {
+          "area": {"type": "string", "minLength": 1},
+          "scope": {"enum": ["creative", "technical", "all"]},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "inferred_assumptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["statement", "basis", "confidence", "reversible"],
+        "properties": {
+          "statement": {"type": "string", "minLength": 1},
+          "basis": {"type": "string", "minLength": 1},
+          "confidence": {"enum": ["low", "medium", "high"]},
+          "reversible": {"type": "boolean"}
+        }
+      }
+    },
+    "recommended_choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "choice", "reason"],
+        "properties": {
+          "question": {"type": "string", "minLength": 1},
+          "choice": {"type": "string", "minLength": 1},
+          "reason": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "unresolved_blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "why_blocking"],
+        "properties": {"question": {"type": "string", "minLength": 1}, "why_blocking": {"type": "string", "minLength": 1}}
+      }
+    },
+    "non_goals": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "constraints": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "requested_deliverables": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  }
+}

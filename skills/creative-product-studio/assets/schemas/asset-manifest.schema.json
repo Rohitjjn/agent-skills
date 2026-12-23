@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "creative-product-studio/asset-manifest.schema.json",
+  "title": "Creative Product Studio asset manifest",
+  "description": "One entry per piece of artwork, imagery, icon, audio or font a product needs, with where it is used, how it is made, who owns it and whether it is finished. Cross-checks (unique ids, dependency cycles, file existence, licence and alt-text completeness) are done by scripts/validate_artifacts.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project", "assets"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "project": {"type": "string", "minLength": 1},
+    "assets": {"type": "array", "items": {"$ref": "#/$defs/asset"}}
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "purpose", "type", "status", "priority", "placement"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$", "maxLength": 80},
+        "purpose": {"type": "string", "minLength": 1},
+        "type": {"enum": ["vector", "raster", "photograph", "3d", "animation", "icon", "procedural", "audio", "video", "font"]},
+        "status": {"enum": ["needed", "in-progress", "created", "approved", "blocked", "deprecated"]},
+        "priority": {"enum": ["essential", "important", "decorative"]},
+        "placement": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "viewBox": {"type": "string"},
+            "width": {"type": "integer", "minimum": 1},
+            "height": {"type": "integer", "minimum": 1},
+            "aspect_ratio": {"type": "string"}
+          }
+        },
+        "format": {"type": "string"},
+        "technique": {"enum": ["authored-svg", "css", "canvas", "procedural", "generated-image", "photo", "3d-render", "rive", "lottie", "user-supplied", "licensed-library"]},
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind"],
+          "properties": {
+            "kind": {"enum": ["authored", "generated", "licensed", "user-supplied", "open-license", "procedural"]},
+            "tool": {"type": "string"},
+            "author": {"type": "string"},
+            "reference": {"type": "string"}
+          }
+        },
+        "license": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status"],
+          "properties": {
+            "status": {"enum": ["original", "user-owned", "licensed", "open-license", "unknown", "not-applicable"]},
+            "name": {"type": "string"},
+            "notes": {"type": "string"}
+          }
+        },
+        "file": {"type": "string", "minLength": 1},
+        "canonical_reference": {"type": "string"},
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "description"],
+            "properties": {
+              "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
+              "description": {"type": "string", "minLength": 1},
+              "file": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "alt": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["decorative"],
+          "properties": {"decorative": {"type": "boolean"}, "text": {"type": "string"}}
+        },
+        "optimization": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status"],
+          "properties": {"status": {"enum": ["not-started", "done", "not-applicable"]}, "notes": {"type": "string"}}
+        },
+        "dependencies": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "blocked_reason": {"type": "string"},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}

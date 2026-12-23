@@ -1,0 +1,46 @@
+# Discovery state: what is known, decided, delegated and still open. Keep it small and free of personal or sensitive data.
+# Blank check:  python scripts/validate_artifacts.py discovery-state discovery-state.yaml --template
+# Filled check: python scripts/validate_artifacts.py discovery-state discovery-state.yaml
+schema_version: "1.0"
+status: gathering          # gathering | ready | building | paused | done. 'ready' and 'building' need unresolved_blockers to be empty.
+interaction: interactive   # interactive | non-interactive (no one to answer: proceed on documented assumptions)
+modes: [AUTO]              # DISCOVER CONCEPT STRATEGY BRAND ART_DIRECTION CHARACTER DESIGN PROTOTYPE FRONTEND FULLSTACK BUILD REDESIGN EXTEND AUDIT POLISH OPTIMIZE MAINTAIN AUTO
+depth: AUTO                # QUICK | STANDARD | PREMIUM | SIGNATURE | STUDIO | AUTO
+autonomy: AUTO             # STRICT | GUIDED | CREATIVE | STUDIO | EXPLORATION | AUTO
+batches_asked: 0           # normally 0 to 2; 3 only if the user invites another batch
+language: ""               # the language the user writes in, for example English or Hinglish
+capabilities:              # what this runtime can really do; it decides what you may claim later
+  file_system: null
+  shell: null
+  browser_automation: null
+  image_generation: null
+  subagents: null
+  question_tool: null
+  network: null
+
+explicit_requirements: [""]   # what the user said must be true, in their words where possible
+known_context:                # facts you found rather than asked
+  - fact: ""
+    source: ""                # conversation | attachment | project | tool
+user_preferences:
+  - topic: ""
+    value: ""
+delegated_decisions:          # what the user handed to you
+  - area: ""
+    scope: ""                 # creative | technical | all
+    note: ""
+inferred_assumptions:         # safe guesses you are carrying; irreversible ones must be confirmed
+  - statement: ""
+    basis: ""
+    confidence: ""            # low | medium | high
+    reversible: null
+recommended_choices:          # where the user said "recommended": the specific choice you made for them
+  - question: ""
+    choice: ""
+    reason: ""
+unresolved_blockers:          # only what genuinely stops the work
+  - question: ""
+    why_blocking: ""
+non_goals: [""]
+constraints: [""]
+requested_deliverables: [""]

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project": "",
+  "assets": [
+    {
+      "id": "",
+      "purpose": "",
+      "type": "",
+      "status": "needed",
+      "priority": "",
+      "placement": [""],
+      "dimensions": {"viewBox": "", "aspect_ratio": ""},
+      "format": "",
+      "technique": "",
+      "source": {"kind": "", "tool": "", "reference": ""},
+      "license": {"status": "unknown", "name": "", "notes": ""},
+      "file": "",
+      "canonical_reference": "",
+      "variants": [],
+      "alt": {"decorative": null, "text": ""},
+      "optimization": {"status": "not-started", "notes": ""},
+      "dependencies": [],
+      "notes": "TODO: one entry per piece of artwork, imagery, icon, audio or font. Delete fields that do not apply. A created or approved asset needs a file, a resolved licence and alt text or a decorative mark."
+    }
+  ]
+}

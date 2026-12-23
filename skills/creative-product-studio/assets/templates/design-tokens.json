@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "name": "",
+    "version": "0.1.0",
+    "description": "TODO: what these tokens belong to. Values are yours to choose; this file ships none."
+  },
+  "tokens": {
+    "color": {
+      "$type": "color",
+      "primitive": {
+        "TODO-ramp-100": {"$value": ""}
+      },
+      "semantic": {
+        "surface": {"canvas": {"$value": ""}, "raised": {"$value": ""}},
+        "text": {"default": {"$value": ""}, "muted": {"$value": ""}, "on-action": {"$value": ""}},
+        "action": {"primary": {"$value": ""}},
+        "focus": {"ring": {"$value": ""}},
+        "status": {
+          "success": {"$value": ""},
+          "warning": {"$value": ""},
+          "danger": {"$value": ""},
+          "info": {"$value": ""}
+        }
+      }
+    },
+    "font": {
+      "$type": "fontFamily",
+      "display": {"$value": ""},
+      "body": {"$value": ""}
+    },
+    "size": {
+      "$type": "dimension",
+      "text-ui": {"$value": ""},
+      "touch-target": {"$value": ""}
+    },
+    "space": {
+      "$type": "dimension",
+      "1": {"$value": ""}
+    },
+    "radius": {
+      "$type": "dimension",
+      "control": {"$value": ""}
+    },
+    "motion": {
+      "duration": {"$type": "duration", "micro": {"$value": ""}, "state": {"$value": ""}},
+      "easing": {"$type": "cubicBezier", "standard": {"$value": ""}}
+    }
+  },
+  "themes": {},
+  "contrastPairs": [
+    {"foreground": "", "background": "", "role": "", "note": "TODO: declare every text, surface, action and focus pair the product uses, in each theme."}
+  ]
+}

@@ -1,0 +1,215 @@
+# Product DNA for an illustrative product. A different product gets different answers in every field.
+schema_version: "1.0"
+revision: 2
+updated: "2026-12-21"
+
+product:
+  name: Kahani Nest
+  purpose: Help children aged 6 to 9 build reading confidence in Hindi and English through short illustrated stories read aloud with a parent.
+  audience:
+    - Children aged 6 to 9 reading Hindi and English at early-primary level.
+    - Parents and grandparents who read with them, usually on one shared phone.
+  user_outcomes:
+    - A child finishes a 3 to 5 minute story and feels that they read it.
+    - A parent sees which words were hard without anything that feels like a test.
+  primary_action: Read the next page of a story aloud together.
+  value_proposition: Short bilingual stories where each page you read stitches a leaf into a tailorbird's nest, so progress is something you can see and never a score.
+  archetypes: [education-children, consumer-mobile]
+  platforms: [mobile-web, tablet]
+  completion_level: prototype
+
+brand:
+  positioning: The unhurried reading companion for bilingual families, a quiet alternative to points-and-badges learning apps.
+  personality: [warm, patient, playful, unhurried]
+  emotional_identity: Calm pride, the feeling of "I read that myself".
+  voice:
+    summary: A kind older cousin who reads with you. Short sentences, Hindi and English side by side, never scolding.
+    do:
+      - Praise a specific word the child read, not a general "Great job".
+      - Offer the next step as an invitation.
+    avoid:
+      - Scores, red marks and the word "wrong".
+      - Messages about lost streaks or missed days.
+  vocabulary:
+    - term: Nest
+      use: The child's own progress space.
+      avoid: dashboard, profile
+    - term: Leaf
+      use: One finished page.
+      avoid: point, XP, coin
+
+creative:
+  thesis: Every page you read stitches a leaf into a nest.
+  translations:
+    artwork: Layered cut-paper leaves, branches and thread; a tailorbird who sews.
+    progress: A nest that fills with leaves; no numbers on child screens.
+    motion: Unhurried and tactile, things settle like paper; a thread draws across a finished page.
+    tone: Gentle encouragement in the child's chosen language.
+    interaction: Tapping a finished word drops a leaf toward the nest.
+    return_experience: The nest is exactly as the child left it, with one leaf waiting to be placed.
+  signature_elements:
+    - kind: character
+      description: Darzi, a tailorbird who stitches leaves.
+      rationale: Gives the progress metaphor a reason to exist and the child a friendly reading companion.
+    - kind: motif
+      description: A running-stitch line that joins words, pages and progress.
+      rationale: Makes the thesis visible in the interface chrome at almost no cost.
+    - kind: interaction
+      description: Finishing a page draws the stitch across it and adds one leaf to the nest, at most 1.2 seconds and skippable.
+      rationale: Celebrates reading, not tapping, and fades into the background through repetition.
+  omissions:
+    - element: Points, levels and leaderboards
+      reason: They turn reading into competition and the nest already shows progress.
+    - element: Streak counter
+      reason: Loss framing is wrong for young children's reading.
+    - element: Sound on by default
+      reason: The phone is shared in family rooms; sound is opt-in.
+    - element: Fully 3D nest
+      reason: Cost without added meaning; layered vector reads as warm and loads fast on low-cost phones.
+
+visual:
+  direction: Warm layered cut-paper in a late-afternoon courtyard palette.
+  art_direction: Overlapping vector shapes with a soft offset shadow, no outlines, faint paper grain. Darzi is built from the same shapes as the leaves.
+  colors:
+    - {name: Paper, role: canvas, value: "#f6efe2"}
+    - {name: Neem ink, role: text, value: "#1f2a24"}
+    - {name: Leaf, role: primary action, value: "#2f6b4f"}
+    - {name: Marigold, role: highlight fill behind dark text, value: "#e89b00"}
+    - {name: Thread red, role: stitch line, value: "#b3412f", note: Decorative only; finished words also get a non-colour cue.}
+    - {name: Night nest, role: dark theme canvas, value: "#16201b"}
+  typography:
+    display: {family: Baloo 2, source: google-fonts, fallback: "'Noto Sans Devanagari', system-ui, sans-serif", role: Headings and the story text in both scripts, license: SIL Open Font License 1.1}
+    body: {family: Mukta, source: google-fonts, fallback: "'Noto Sans Devanagari', system-ui, sans-serif", role: Interface text and parent screens, license: SIL Open Font License 1.1}
+    scale: Ratio 1.25. Reading text 24px at line-height 1.7 for Devanagari and 22px at 1.6 for Latin. Interface text never below 16px.
+    notes: Verify glyph coverage for the story vocabulary before release.
+  composition: Reader pages put one illustration above the text; the text sits in the lower third on a calm panel no wider than 60 characters.
+  spacing: An 8-point base with generous padding, 24 to 32px, around reading text.
+  geometry: Soft leaf-shaped corners, 20px on cards and fully round buttons; no sharp corners on child-facing surfaces.
+  materiality: Paper and thread. Layered with soft shadows, no glass.
+  iconography: Thread-stroked icons, 3px stroke with round caps on a 32px grid, always with a visible text label.
+  tokens_file: docs/product-studio/design-tokens.json
+
+character:
+  enabled: true
+  name: Darzi
+  role: Tailorbird companion who stitches leaves into the nest.
+  bible_path: docs/product-studio/character-bible.md
+  rules:
+    - Never scolds and never reacts to a mistake with sadness.
+    - Silent by default; speaks only short encouragements in the child's chosen language.
+    - Hidden entirely in Quiet mode and on every parent-facing screen.
+
+illustration:
+  system: Layered cut-paper vector kit; leaf, branch, nest and Darzi share the same construction shapes.
+  asset_strategy: Hand-authored SVG with named layers. No raster characters. Story pages are SVG scenes composed from the kit.
+  manifest_path: docs/product-studio/asset-manifest.json
+
+motion:
+  personality: Unhurried and tactile; things settle like paper, nothing bounces.
+  signature_interactions:
+    - Stitch and leaf on page completion, 1.2 seconds, skippable.
+  reduced_motion: Travel and drawing animations become instant state changes or 150ms fades, and Darzi shows still poses.
+  sound:
+    policy: opt-in
+    notes: A soft page rustle and chime, off until a parent turns it on.
+  haptics:
+    policy: none
+
+accessibility:
+  target: WCAG 2.2 AA
+  motion_policy: Respect prefers-reduced-motion and offer an in-app Quiet mode.
+  notes:
+    - Touch targets of at least 48px.
+    - Hindi and English are real text, never baked into images.
+    - Finished words get a stitched underline as well as a colour change.
+
+engagement:
+  principles:
+    - Progress mirrors real reading.
+    - Every story ends at a natural stopping point.
+  personalization: The child names the nest and picks Darzi's accent colour; both stay on the device.
+  notifications: none
+  prohibited_patterns:
+    - Streaks and loss messages.
+    - Time-limited rewards.
+    - Comparing children with each other.
+    - Advertising or outbound links in child mode.
+
+technology:
+  stack: [React with TypeScript, Vite, SVG illustration components]
+  constraints:
+    - Works offline after the first load.
+    - No child personal data collected or sent anywhere.
+  dependency_policy: No animation library; CSS and the Web Animations API cover the stitch motion.
+
+constraints:
+  explicit_requirements:
+    - Hindi and English are first-class on every screen.
+    - Parents read alongside the child.
+    - Runs on low-cost Android phones.
+  prohibitions:
+    - Accounts for children.
+    - Advertising.
+    - Third-party analytics.
+
+decisions:
+  - id: d1
+    area: platform
+    decision: Installable mobile web app first; native only if read-aloud audio needs it.
+    provenance: delegated
+    status: active
+    reversible: true
+    rationale: Shared low-cost phones; a web app avoids store friction.
+    date: "2026-12-21"
+  - id: d2
+    area: progress
+    decision: No points, levels or streaks anywhere.
+    provenance: user
+    status: active
+    reversible: true
+    date: "2026-12-21"
+  - id: d3
+    area: character
+    decision: Darzi appears on the nest and at page completion only.
+    provenance: studio
+    status: active
+    reversible: true
+    rationale: Keeps the character supportive rather than interruptive while reading.
+  - id: d4
+    area: sound
+    decision: Sound is off until a parent enables it.
+    provenance: inferred
+    status: provisional
+    reversible: true
+  - id: d5
+    area: night theme
+    decision: Add a re-derived dark theme for bedtime reading.
+    provenance: studio
+    status: active
+    reversible: true
+    date: "2026-12-21"
+
+assumptions:
+  - statement: Most sessions happen on a shared parent phone.
+    confidence: medium
+    validate_by: Ask three parents, then check the device mix after a pilot.
+  - statement: The team can author simple, accurate Hindi and English story text.
+    confidence: high
+
+unresolved:
+  - issue: Who reviews story language for quality and age-appropriateness.
+    impact: high
+
+limitations:
+  - Prototype with three story fixtures; no content backend.
+  - Offline behaviour not yet tested on low-end Android.
+
+lifecycle:
+  stable: [creative thesis, Darzi's silhouette, running-stitch motif, colour roles]
+  temporary:
+    - name: Festival lantern leaf
+      kind: seasonal
+
+revisions:
+  - {revision: 1, date: "2026-12-14", summary: Initial DNA from discovery and the chosen direction.}
+  - {revision: 2, date: "2026-12-21", summary: Added the night theme and Quiet mode after the pilot screen review.}

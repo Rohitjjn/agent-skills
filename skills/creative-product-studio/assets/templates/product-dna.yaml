@@ -1,0 +1,138 @@
+# Product DNA: the durable identity of one product. Lives in the user's project (for example docs/product-studio/product-dna.yaml),
+# never in the installed skill. Delete sections you do not need: only product.name, purpose, audience and primary_action are required.
+# Keep it compact: summaries and decisions, not essays. Quote YAML values that read as booleans (on, off, yes, no).
+# Blank check:  python scripts/validate_artifacts.py product-dna product-dna.yaml --template
+# Filled check: python scripts/validate_artifacts.py product-dna product-dna.yaml
+schema_version: "1.0"
+revision: 1
+updated: ""                   # YYYY-MM-DD
+
+product:
+  name: ""
+  purpose: ""                 # one sentence: who it helps and with what
+  audience: [""]
+  user_outcomes: [""]
+  primary_action: ""          # the one thing people come to do
+  value_proposition: ""
+  archetypes: [""]            # categories whose norms apply (see references/product-archetypes.md)
+  platforms: [""]
+  completion_level: ""        # spec | mockup | prototype | frontend | local-app | full-stack | deployed | production-ready
+
+brand:
+  positioning: ""
+  personality: [""]           # three to five traits you can design against
+  emotional_identity: ""      # the feeling people should leave with
+  voice:
+    summary: ""
+    do: [""]
+    avoid: [""]
+  vocabulary:
+    - term: ""
+      use: ""
+      avoid: ""
+
+creative:
+  thesis: ""                  # one sentence that predicts design decisions and can veto ideas
+  translations:               # how the thesis shows up; keep the aspects that matter here
+    artwork: ""
+    motion: ""
+    tone: ""
+  signature_elements:         # two to four that earn their place; kinds: color shape motif type-treatment illustration-language character motion interaction sound experience language ritual
+    - kind: ""
+      description: ""
+      rationale: ""
+  omissions:                  # what you chose not to add, and why
+    - element: ""
+      reason: ""
+
+visual:
+  direction: ""
+  art_direction: ""
+  colors:
+    - name: ""
+      role: ""
+      value: ""
+  typography:
+    display: {family: "", source: "", fallback: "", role: "", license: ""}
+    body: {family: "", source: "", fallback: "", role: "", license: ""}
+    scale: ""
+  composition: ""
+  spacing: ""
+  geometry: ""
+  materiality: ""
+  iconography: ""
+  tokens_file: ""
+
+character:
+  enabled: false              # false is a complete, valid answer
+  name: ""
+  role: ""
+  bible_path: ""
+  rules: [""]
+
+illustration:
+  system: ""
+  asset_strategy: ""
+  manifest_path: ""
+
+motion:
+  personality: ""
+  signature_interactions: [""]
+  reduced_motion: ""
+  sound: {policy: "", notes: ""}      # silent | opt-in | default-on
+  haptics: {policy: "", notes: ""}    # none | opt-in | default-on
+
+accessibility:
+  target: ""
+  motion_policy: ""
+  notes: [""]
+
+engagement:
+  principles: [""]
+  personalization: ""
+  notifications: ""           # none | user-scheduled | opt-in-event-driven
+  prohibited_patterns: [""]
+
+technology:
+  stack: [""]
+  constraints: [""]
+  dependency_policy: ""
+
+constraints:
+  explicit_requirements: [""]
+  prohibitions: [""]
+  preserve: [""]              # existing brand, components or behaviour that must survive changes
+
+decisions:                    # the log. Supersede rather than delete.
+  - id: ""                    # for example d1
+    area: ""
+    decision: ""
+    provenance: ""            # user | project | inferred | studio | delegated
+    status: ""                # active | provisional | superseded
+    reversible: null
+    rationale: ""
+    date: ""
+    supersedes: ""
+
+assumptions:
+  - statement: ""
+    confidence: ""            # low | medium | high
+    validate_by: ""
+
+unresolved:
+  - issue: ""
+    impact: ""                # low | medium | high
+
+limitations: [""]
+
+lifecycle:
+  stable: [""]                # the parts of the identity that must not drift
+  temporary:                  # campaigns, seasons, experiments
+    - name: ""
+      kind: ""                # campaign | seasonal | experiment
+      expires: ""
+
+revisions:
+  - revision: 1
+    date: ""
+    summary: ""

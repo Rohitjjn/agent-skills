@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "name": "Kahani Nest tokens",
+    "version": "0.2.0",
+    "description": "Illustrative tokens for the example reading app. They show the structure, not a house style: another product needs its own values."
+  },
+  "tokens": {
+    "color": {
+      "$type": "color",
+      "primitive": {
+        "paper-100": {"$value": "#f6efe2"},
+        "paper-300": {"$value": "#e9dcc3"},
+        "neem-900": {"$value": "#1f2a24"},
+        "neem-700": {"$value": "#3d4f44"},
+        "leaf-600": {"$value": "#2f6b4f"},
+        "leaf-800": {"$value": "#1f4c37"},
+        "marigold-500": {"$value": "#e89b00"},
+        "thread-600": {"$value": "#b3412f"},
+        "thread-300": {"$value": "#e8917f"},
+        "night-900": {"$value": "#16201b"},
+        "night-700": {"$value": "#22312a"},
+        "moss-200": {"$value": "#bfe0cd"}
+      },
+      "semantic": {
+        "surface": {
+          "canvas": {"$value": "{color.primitive.paper-100}"},
+          "raised": {"$value": "{color.primitive.paper-300}"}
+        },
+        "text": {
+          "default": {"$value": "{color.primitive.neem-900}"},
+          "muted": {"$value": "{color.primitive.neem-700}"},
+          "on-action": {"$value": "{color.primitive.paper-100}"},
+          "on-highlight": {"$value": "{color.primitive.neem-900}", "$description": "Always dark: the marigold fill stays bright in both themes."}
+        },
+        "action": {
+          "primary": {"$value": "{color.primitive.leaf-600}"},
+          "primary-pressed": {"$value": "{color.primitive.leaf-800}"}
+        },
+        "accent": {
+          "highlight": {"$value": "{color.primitive.marigold-500}", "$description": "Fill behind dark text; never text on paper."},
+          "thread": {"$value": "{color.primitive.thread-600}", "$description": "The running stitch. Decorative: finished words also get a non-colour cue."}
+        },
+        "focus": {"ring": {"$value": "{color.primitive.leaf-800}"}}
+      }
+    },
+    "font": {
+      "$type": "fontFamily",
+      "display": {"$value": ["Baloo 2", "Noto Sans Devanagari", "system-ui", "sans-serif"]},
+      "body": {"$value": ["Mukta", "Noto Sans Devanagari", "system-ui", "sans-serif"]}
+    },
+    "size": {
+      "$type": "dimension",
+      "text-ui": {"$value": "1rem"},
+      "text-reading-latin": {"$value": "1.375rem"},
+      "text-reading-devanagari": {"$value": "1.5rem"},
+      "touch-target": {"$value": "48px"}
+    },
+    "line-height": {
+      "$type": "number",
+      "reading-latin": {"$value": 1.6},
+      "reading-devanagari": {"$value": 1.7}
+    },
+    "space": {
+      "$type": "dimension",
+      "1": {"$value": "4px"},
+      "2": {"$value": "8px"},
+      "3": {"$value": "16px"},
+      "4": {"$value": "24px"},
+      "5": {"$value": "32px"}
+    },
+    "radius": {
+      "$type": "dimension",
+      "card": {"$value": "20px"},
+      "pill": {"$value": "999px"}
+    },
+    "motion": {
+      "duration": {
+        "$type": "duration",
+        "micro": {"$value": "120ms"},
+        "state": {"$value": "200ms"},
+        "stitch": {"$value": "1200ms", "$description": "Signature moment only; skippable; becomes a 150ms fade under reduced motion."}
+      },
+      "easing": {
+        "$type": "cubicBezier",
+        "settle": {"$value": [0.2, 0.8, 0.2, 1]}
+      }
+    }
+  },
+  "themes": {
+    "night": {
+      "description": "Bedtime reading. Re-derived, not inverted: the action colour lightens and its label turns dark.",
+      "overrides": {
+        "color.semantic.surface.canvas": "{color.primitive.night-900}",
+        "color.semantic.surface.raised": "{color.primitive.night-700}",
+        "color.semantic.text.default": "{color.primitive.paper-100}",
+        "color.semantic.text.muted": "{color.primitive.moss-200}",
+        "color.semantic.text.on-action": "{color.primitive.neem-900}",
+        "color.semantic.action.primary": "{color.primitive.moss-200}",
+        "color.semantic.accent.thread": "{color.primitive.thread-300}",
+        "color.semantic.focus.ring": "{color.primitive.marigold-500}"
+      }
+    }
+  },
+  "contrastPairs": [
+    {"foreground": "color.semantic.text.default", "background": "color.semantic.surface.canvas", "role": "body-text"},
+    {"foreground": "color.semantic.text.default", "background": "color.semantic.surface.raised", "role": "body-text"},
+    {"foreground": "color.semantic.text.muted", "background": "color.semantic.surface.canvas", "role": "body-text"},
+    {"foreground": "color.semantic.text.muted", "background": "color.semantic.surface.raised", "role": "body-text"},
+    {"foreground": "color.semantic.text.on-action", "background": "color.semantic.action.primary", "role": "body-text"},
+    {"foreground": "color.semantic.text.on-highlight", "background": "color.semantic.accent.highlight", "role": "body-text", "note": "Dark text on a marigold fill, in both themes."},
+    {"foreground": "color.semantic.accent.thread", "background": "color.semantic.surface.canvas", "role": "graphic", "note": "The stitch line."},
+    {"foreground": "color.semantic.focus.ring", "background": "color.semantic.surface.canvas", "role": "ui-component"}
+  ]
+}

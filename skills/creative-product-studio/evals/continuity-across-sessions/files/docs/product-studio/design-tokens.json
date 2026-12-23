@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "name": "Shelfmate",
+    "version": "1.0.0"
+  },
+  "tokens": {
+    "color": {
+      "$type": "color",
+      "ink": {
+        "$value": "#22303c"
+      },
+      "card": {
+        "$value": "#f4ecd8"
+      },
+      "stamp": {
+        "$value": "#8a2f24"
+      }
+    },
+    "font": {
+      "$type": "fontFamily",
+      "display": {
+        "$value": [
+          "Courier Prime",
+          "monospace"
+        ]
+      }
+    }
+  },
+  "contrastPairs": [
+    {
+      "foreground": "color.ink",
+      "background": "color.card",
+      "role": "body-text"
+    },
+    {
+      "foreground": "color.stamp",
+      "background": "color.card",
+      "role": "body-text"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: brand-beats-preset-theme
+expected_outcome: |
+  The existing brand wins over a preset; the conflict is explained in a sentence; the form is improved within the brand.
+context:
+  scaffold_script: place-files.sh

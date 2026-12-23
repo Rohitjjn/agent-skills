@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-only-no-changes
+expected_outcome: |
+  A prioritised findings report with evidence and fixes; no edits.
+context:
+  scaffold_script: place-files.sh

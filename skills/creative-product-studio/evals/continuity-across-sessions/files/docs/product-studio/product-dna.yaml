@@ -1,0 +1,27 @@
+schema_version: "1.0"
+revision: 1
+updated: "2026-11-02"
+product:
+  name: Shelfmate
+  purpose: Help a household keep track of the books they own and lend.
+  audience: [Families with a few hundred books]
+  primary_action: Find a book and see who has it.
+creative:
+  thesis: Every book has a place and a borrower's card.
+  omissions:
+    - {element: Social feed, reason: A home library is private.}
+brand:
+  voice:
+    summary: A calm librarian, short and precise.
+    avoid: [Exclamation marks, Gamified language]
+visual:
+  direction: Library card paper and date-stamp ink.
+  tokens_file: docs/product-studio/design-tokens.json
+accessibility:
+  target: WCAG 2.2 AA
+constraints:
+  prohibitions: [Streaks, Public sharing]
+decisions:
+  - {id: d1, area: metaphor, decision: Lending shows as a date stamp on a card., provenance: studio, status: active, reversible: true}
+revisions:
+  - {revision: 1, date: "2026-11-02", summary: First version.}

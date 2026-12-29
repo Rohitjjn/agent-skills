@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/pdf maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: pdf
 description: Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/pdf (Apache-2.0)"
+  tags: "pdf, documents, forms, ocr"
+  triggers: "PDF file; merge or split PDFs; fill a PDF form; extract text or tables from a PDF; OCR a scanned PDF; extract text from a scanned document; scanned contract; fill a government form"
 ---
 
 # PDF Processing Guide

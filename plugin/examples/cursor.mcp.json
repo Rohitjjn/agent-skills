@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rohit-skills": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/agent-skills/plugin/mcp_server.py"
+      ]
+    }
+  }
+}

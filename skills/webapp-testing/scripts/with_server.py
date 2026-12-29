@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 """
 Start one or more servers, wait for them to be ready, run a command, then clean up.
 

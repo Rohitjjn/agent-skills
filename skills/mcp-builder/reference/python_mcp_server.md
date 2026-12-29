@@ -1,4 +1,5 @@
 # Python MCP Server Implementation Guide
+<!-- Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md. -->
 
 ## Overview
 

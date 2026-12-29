@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/algorithmic-art maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: algorithmic-art
 description: Create generative art with p5.js, using seeded randomness and an interactive viewer with parameter controls, seed navigation and PNG export. Use when the user asks for generative art, algorithmic art, creative coding, flow fields, particle systems, procedural patterns or an interactive art piece in code. Produces a short algorithmic philosophy (.md) and one self-contained HTML viewer, and includes a headless check for determinism and export.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/algorithmic-art (Apache-2.0)"
+  tags: "generative-art, p5.js, creative-coding, visuals"
+  triggers: "generative art; algorithmic art; flow field sketch; creative coding with p5.js; seeded artwork"
 ---
 
 # Algorithmic Art

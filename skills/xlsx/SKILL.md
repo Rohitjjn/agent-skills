@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/xlsx maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: xlsx
 description: "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved."
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/xlsx (Apache-2.0)"
+  tags: "excel, xlsx, spreadsheet, csv"
+  triggers: "Excel file; spreadsheet formulas; clean this CSV; .xlsx workbook; excel sheet banao; workbook with totals; monthly numbers in a sheet; sheet mein formula lagana; pivot table"
 ---
 
 # XLSX creation, editing, and analysis

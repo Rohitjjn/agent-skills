@@ -1,10 +1,18 @@
 ---
+# Edition of anthropics/skills/claude-api maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: claude-api
 description: |-
   Reference for the Claude API / Anthropic SDK: model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration.
   TRIGGER: read BEFORE opening the target file, even for a one-liner, whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching), never answer from memory; OR the task is LLM-shaped, provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens).
   SKIP only when working on another provider (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (no provider named: run this grep FIRST, don't Read the file).
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/claude-api (Apache-2.0)"
+  tags: "claude-api, anthropic-sdk, llm, tool-use"
+  triggers: "call the Claude API; Anthropic SDK code; Claude model ids or pricing; streaming or tool use with Claude; prompt caching"
 ---
 
 # Building LLM-Powered Applications with Claude

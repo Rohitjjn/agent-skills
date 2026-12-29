@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/mcp-builder maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: mcp-builder
 description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/mcp-builder (Apache-2.0)"
+  tags: "mcp, model-context-protocol, server, tools"
+  triggers: "build an MCP server; expose an API as MCP tools; Model Context Protocol integration; add tools for an agent; wrap a REST API as tools"
 ---
 
 # MCP Server Development Guide

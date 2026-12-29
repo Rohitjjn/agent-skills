@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/frontend-design maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: frontend-design
 description: Guidance for distinctive, intentional visual design. Use whenever building or restyling a web page, app screen, dashboard, landing page, component or any visual layout, including requests like "make it look good" with no style given, so the result has a point of view instead of the generic generated look. Covers identity brief, typography, colour, layout, motion, copy, and a measurable check for common generated-page defaults and the accessibility floor.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/frontend-design (Apache-2.0)"
+  tags: "frontend, ui, web-design, css"
+  triggers: "design a landing page; restyle this web page; make this UI look good; dashboard visual design; improve typography and layout; website design karo; homepage that does not look like a template; make a page look professional"
 ---
 
 # Frontend Design

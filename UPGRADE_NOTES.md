@@ -77,3 +77,17 @@ All upgraded skills are under their existing Apache 2.0 licences, and the files 
 python tests/run_all.py
 RUN_SLOW=1 MCP_PYTHON_V1=<python with mcp<2> MCP_PYTHON_V2=<python with mcp>=2> python tests/run_all.py
 ```
+
+## v1.0.0, 26 December 2026: the library edition by Rohit Badetia
+
+**New**
+- `creative-product-studio` (product discovery, creative direction, brand, UX, art direction, motion, engineering) with templates, schemas, scripts and test cases.
+- `skill-router`, `registry.json` and `scripts/build_registry.py` (standard library only; `--check` for CI).
+- `plugin/mcp_server.py`: `list_skills`, `match_skills`, `load_skill` over stdio, for MCP 2026-07-28 and 2024-11-05 to 2025-11-25.
+- `cli/install.py` and `install.sh`, plugin and extension manifests, sample MCP configs.
+- Test cases for `exact-direction-roadmap` and `skill-router`; Apache-2.0 licence files for the original skills.
+
+**Changed**
+- Every `SKILL.md` gained `metadata` (version, author, tags, triggers, and for adapted skills `original_author` and `based_on`). These live under `metadata` because the Agent Skills specification and claude.ai reject unknown top-level keys.
+- Files changed from upstream carry an Apache 2.0 modification notice; `scripts/upstream_manifest.json` lists them.
+- The marketplace is now named `rohitjjn` and offers one plugin, `rohit-agent-skills`. The old name `anthropic-agent-skills` is reserved for Anthropic, so Claude Code refused to add the old marketplace. The `document-skills`, `example-skills` and similar groups are gone; install the plugin, or pick skills with the CLI.

@@ -1,6 +1,15 @@
 ---
+# Edition of anthropics/skills/doc-coauthoring maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: doc-coauthoring
 description: Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/doc-coauthoring (no licence stated upstream)"
+  license_note: "not stated upstream"
+  tags: "writing, documentation, proposals, specs"
+  triggers: "co-write a document; draft a proposal; write a technical spec; decision document; structure this write-up"
 ---
 
 # Doc Co-Authoring Workflow

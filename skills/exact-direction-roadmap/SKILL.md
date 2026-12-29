@@ -11,6 +11,12 @@ description: >
   produce an approval-ready roadmap before execution. Do not trigger for straightforward factual
   questions, translations, calculations, small edits, or clearly specified low-risk tasks that
   can be completed directly without meaningful strategic choices.
+license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  tags: "planning, roadmap, strategy"
+  triggers: "make a roadmap; exact step by step plan; plan this properly; roadmap banao; kahan se shuru karun"
 ---
 
 # Exact Direction Roadmap

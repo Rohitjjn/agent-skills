@@ -1,4 +1,5 @@
 ---
+# Edition of anthropics/skills/discernment-nudge maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: discernment-nudge
 description: >
   After you give a substantive answer or draft that the user may act on
@@ -17,6 +18,14 @@ description: >
   to double-check, cite, or review — the skill file explains these
   boundaries and the exact output format.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Anthropic"
+  maintainer: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/discernment-nudge (Apache-2.0); instructions unchanged, evals added"
+  tags: "critical-thinking, verification, advice"
+  triggers: "double-check this advice; sanity check this plan; how reliable is this estimate; verify before I act on it"
 ---
 
 # Discernment nudge

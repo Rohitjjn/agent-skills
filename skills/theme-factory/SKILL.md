@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/theme-factory maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: theme-factory
 description: Build and apply a visual identity (palette, typefaces, shape and motion rules) for slides, documents, reports and HTML pages. Use whenever someone asks to theme, style, brand or restyle an artifact, wants "a colour scheme" or "a look", or has an artifact that needs one consistent identity and no brand to follow. Designs a bespoke theme from the brief by default and validates it for contrast and generic-default tells; ten ready-made presets remain for people who want to pick from a menu.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/theme-factory (Apache-2.0)"
+  tags: "theme, palette, typography, styling"
+  triggers: "theme this slide deck or report; pick a colour palette and fonts; apply a visual theme"
 ---
 
 # Theme Factory

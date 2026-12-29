@@ -1,3 +1,5 @@
+> **About this edition.** This is Rohit Badetia's edition of the skills. The notices below are kept unchanged from upstream and apply to the third-party components bundled with those skills. Skill authorship and licences are listed in [CREDITS.md](CREDITS.md).
+
 # **Third-Party Notices**
 
 THE FOLLOWING SETS FORTH ATTRIBUTION NOTICES FOR THIRD PARTY SOFTWARE THAT MAY BE CONTAINED IN PORTIONS OF THIS PRODUCT.

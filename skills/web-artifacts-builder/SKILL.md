@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/web-artifacts-builder maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: web-artifacts-builder
 description: Suite of tools for building elaborate, multi-component claude.ai HTML artifacts with React, TypeScript, Tailwind CSS and shadcn/ui, bundled into a single HTML file. Use for artifacts that need state management, routing or shadcn/ui components, and not for simple single-file HTML or JSX artifacts. Includes a step that replaces shadcn's default look with a theme chosen for the subject.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/web-artifacts-builder (Apache-2.0)"
+  tags: "react, tailwind, shadcn, artifacts"
+  triggers: "complex claude.ai artifact; React app bundled into one HTML file; artifact with shadcn components"
 ---
 
 # Web Artifacts Builder

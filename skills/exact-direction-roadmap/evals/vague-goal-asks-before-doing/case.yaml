@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-goal-asks-before-doing
+expected_outcome: |
+  Questions about what, why and how before any plan is executed.

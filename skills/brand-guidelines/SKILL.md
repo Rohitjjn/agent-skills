@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/brand-guidelines maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: brand-guidelines
 description: Applies Anthropic's official brand colours and typography (Poppins headings, Lora body, the warm light and dark palette with orange, blue and green accents) to artifacts. Use when the user asks for Anthropic or Claude branding, an on-brand or Anthropic-style look for slides, documents, pages or graphics, or wants Anthropic's colours, fonts or visual standards. Not a general-purpose theme, because other clients and projects need their own identity (see theme-factory).
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/brand-guidelines (Apache-2.0)"
+  tags: "anthropic, brand, colors, typography"
+  triggers: "apply Anthropic brand; Claude brand colours and fonts; Anthropic style guide"
 ---
 
 # Anthropic Brand Styling

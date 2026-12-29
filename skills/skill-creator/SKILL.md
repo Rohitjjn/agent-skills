@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/skill-creator maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: skill-creator
 description: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/skill-creator (Apache-2.0)"
+  tags: "agent-skills, evals, authoring"
+  triggers: "create a new skill; improve a skill; write evals for a skill; optimize a skill description; turn this workflow into a skill; package a checklist as an agent skill; skill description does not trigger"
 ---
 
 # Skill Creator

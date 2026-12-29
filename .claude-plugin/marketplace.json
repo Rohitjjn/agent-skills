@@ -1,72 +1,39 @@
 {
-  "name": "anthropic-agent-skills",
+  "name": "rohitjjn",
   "owner": {
-    "name": "Keith Lazuka",
-    "email": "klazuka@anthropic.com"
+    "name": "Rohit Badetia",
+    "url": "https://github.com/Rohitjjn"
   },
-  "metadata": {
-    "description": "Anthropic example skills",
-    "version": "1.0.0"
-  },
+  "description": "Rohit Badetia's agent skills",
   "plugins": [
     {
-      "name": "document-skills",
-      "description": "Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities",
+      "name": "rohit-agent-skills",
       "source": "./",
-      "strict": false,
+      "description": "Universal agent skill library and MCP plugin: 23 skills for product design, documents, frontend, testing and more, with on-demand skill discovery.",
       "skills": [
-        "./skills/xlsx",
-        "./skills/docx",
-        "./skills/pptx",
-        "./skills/pdf"
-      ]
-    },
-    {
-      "name": "example-skills",
-      "description": "Collection of example skills demonstrating various capabilities including skill creation, MCP building, visual design, algorithmic art, internal communications, web testing, artifact building, Slack GIFs, and theme styling",
-      "source": "./",
-      "strict": false,
-      "skills": [
+        "./skills/academy-guide",
         "./skills/algorithmic-art",
         "./skills/brand-guidelines",
         "./skills/canvas-design",
+        "./skills/claude-api",
+        "./skills/creative-product-studio",
+        "./skills/discernment-nudge",
         "./skills/doc-coauthoring",
+        "./skills/docx",
+        "./skills/exact-direction-roadmap",
         "./skills/frontend-design",
         "./skills/internal-comms",
         "./skills/mcp-builder",
+        "./skills/pdf",
+        "./skills/pptx",
         "./skills/skill-creator",
+        "./skills/skill-router",
         "./skills/slack-gif-creator",
         "./skills/theme-factory",
+        "./skills/unicode-art-creator",
         "./skills/web-artifacts-builder",
-        "./skills/webapp-testing"
-      ]
-    }
-    ,
-    {
-      "name": "claude-api",
-      "description": "Claude API and SDK documentation skill for building LLM-powered applications",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/claude-api"
-      ]
-    },
-    {
-      "name": "academy-guide",
-      "description": "Recommends relevant Claude Academy courses, tutorials, and use cases when users ask how to use Claude",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/academy-guide"
-      ]
-    },
-    {
-      "name": "discernment-nudge",
-      "description": "Appends two or three short follow-up questions after a substantive answer to help users check key facts, probe the reasoning, and notice missing context",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/discernment-nudge"
+        "./skills/webapp-testing",
+        "./skills/xlsx"
       ]
     }
   ]

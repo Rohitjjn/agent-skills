@@ -1,4 +1,5 @@
 # Schemas
+<!-- Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md. -->
 
 This document defines the file formats used by skill-creator.
 

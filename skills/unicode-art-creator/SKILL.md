@@ -7,6 +7,12 @@ description: >
   to convert words into text art; or asks for ASCII art, Unicode art, kaomoji, emoji art, or
   decorative lettering. Trigger for direct requests such as "make hello cool", "style my name",
   "good night art", or "write शुभ प्रभात creatively". Keep the result as plain text, not an image.
+license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  tags: "unicode, ascii-art, text-art, emoji"
+  triggers: "make my name stylish; fancy unicode text; ASCII art; aesthetic bio text; stylish status banao; stylish fonts for my name; naam stylish likho; fancy text for bio"
 ---
 
 # Unicode Art Creator

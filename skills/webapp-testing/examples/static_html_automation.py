@@ -1,3 +1,4 @@
+# Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 """Drive a local HTML file through file:// (no server needed).
 
     python examples/static_html_automation.py path/to/page.html

@@ -1,0 +1,180 @@
+{
+  "source": "https://github.com/anthropics/skills",
+  "compared_with_history_up_to": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "notice": "Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.",
+  "skills": {
+    "academy-guide": {
+      "status": "tests-added",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 9
+    },
+    "algorithmic-art": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "templates/generator_template.js",
+        "templates/viewer.html"
+      ],
+      "added_files": 12
+    },
+    "brand-guidelines": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 16
+    },
+    "canvas-design": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 14
+    },
+    "claude-api": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 11
+    },
+    "discernment-nudge": {
+      "status": "tests-added",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 8
+    },
+    "doc-coauthoring": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 12
+    },
+    "docx": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "scripts/office/validate.py",
+        "scripts/office/validators/base.py",
+        "scripts/office/validators/docx.py"
+      ],
+      "added_files": 12
+    },
+    "frontend-design": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md"
+      ],
+      "added_files": 16
+    },
+    "internal-comms": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "examples/3p-updates.md",
+        "examples/company-newsletter.md"
+      ],
+      "added_files": 14
+    },
+    "mcp-builder": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "reference/evaluation.md",
+        "reference/python_mcp_server.md",
+        "scripts/connections.py",
+        "scripts/evaluation.py",
+        "scripts/requirements.txt"
+      ],
+      "added_files": 14
+    },
+    "pdf": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "scripts/convert_pdf_to_images.py",
+        "scripts/extract_form_field_info.py",
+        "scripts/fill_fillable_fields.py"
+      ],
+      "added_files": 14
+    },
+    "pptx": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "scripts/clean.py",
+        "scripts/office/validate.py",
+        "scripts/office/validators/base.py",
+        "scripts/office/validators/docx.py"
+      ],
+      "added_files": 13
+    },
+    "skill-creator": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "agents/analyzer.md",
+        "agents/grader.md",
+        "eval-viewer/generate_review.py",
+        "eval-viewer/viewer.html",
+        "references/schemas.md",
+        "scripts/aggregate_benchmark.py",
+        "scripts/quick_validate.py"
+      ],
+      "added_files": 12
+    },
+    "slack-gif-creator": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "core/easing.py",
+        "core/validators.py"
+      ],
+      "added_files": 10
+    },
+    "theme-factory": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "themes/golden-hour.md",
+        "themes/midnight-galaxy.md",
+        "themes/sunset-boulevard.md"
+      ],
+      "added_files": 14
+    },
+    "web-artifacts-builder": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "scripts/bundle-artifact.sh",
+        "scripts/init-artifact.sh"
+      ],
+      "added_files": 11
+    },
+    "webapp-testing": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "examples/console_logging.py",
+        "examples/element_discovery.py",
+        "examples/static_html_automation.py",
+        "scripts/with_server.py"
+      ],
+      "added_files": 15
+    },
+    "xlsx": {
+      "status": "upgraded",
+      "modified_files": [
+        "SKILL.md",
+        "scripts/office/validate.py",
+        "scripts/office/validators/base.py",
+        "scripts/office/validators/docx.py"
+      ],
+      "added_files": 12
+    }
+  }
+}

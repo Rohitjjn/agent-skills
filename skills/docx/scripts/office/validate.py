@@ -1,3 +1,4 @@
+# Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 """
 Command line tool to validate Office document XML files against XSD schemas and tracked changes.
 

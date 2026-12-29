@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/slack-gif-creator maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: slack-gif-creator
 description: Knowledge and utilities for creating animated GIFs and custom animated emoji optimized for Slack, with constraints, validation, a flashing-safety check, a small-size preview and animation concepts. Use when users ask for an animated GIF, animated emoji or reaction GIF for Slack, for example "make me a GIF of X doing Y for Slack".
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/slack-gif-creator (Apache-2.0)"
+  tags: "gif, slack, animation, emoji"
+  triggers: "animated GIF for Slack; custom animated emoji; Slack reaction GIF; GIF for Slack"
 ---
 
 # Slack GIF Creator

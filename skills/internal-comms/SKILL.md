@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/internal-comms maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: internal-comms
 description: Write internal communications in a company's own formats - 3P updates (Progress, Plans, Problems), company newsletters, FAQ roundups, status reports, leadership updates, project updates and incident reports. Use whenever the user asks for an internal update, announcement, newsletter, FAQ or post-incident write-up, even if they don't name the format. Includes format guides, a plain-writing guide, and a lint for the stock phrases that make internal writing read as machine-written.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/internal-comms (Apache-2.0)"
+  tags: "communications, status-report, newsletter"
+  triggers: "weekly status report; 3P update; company newsletter; incident report; leadership update"
 ---
 
 # Internal Communications

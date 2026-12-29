@@ -1,3 +1,4 @@
+# Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 """MCP Server Evaluation Harness
 
 This script evaluates MCP servers by running test questions against them using Claude.

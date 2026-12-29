@@ -1,3 +1,4 @@
+# Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 """Capture everything the browser complains about while you use a page.
 
     python examples/console_logging.py [URL]        (default http://localhost:5173)

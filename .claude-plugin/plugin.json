@@ -1,0 +1,27 @@
+{
+  "name": "rohit-agent-skills",
+  "version": "1.0.0",
+  "description": "Universal agent skill library and MCP plugin: 23 skills for product design, documents, frontend, testing and more, with on-demand skill discovery.",
+  "author": {
+    "name": "Rohit Badetia",
+    "url": "https://github.com/Rohitjjn"
+  },
+  "homepage": "https://github.com/Rohitjjn/agent-skills",
+  "repository": "https://github.com/Rohitjjn/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "mcp",
+    "claude-code",
+    "skill-library",
+    "ai-agents"
+  ],
+  "mcpServers": {
+    "rohit-skills": {
+      "command": "${PYTHON:-python3}",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/plugin/mcp_server.py"
+      ]
+    }
+  }
+}

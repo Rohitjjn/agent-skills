@@ -5,6 +5,9 @@ license: Complete terms in LICENSE.txt
 compatibility: Works from instructions alone. Optional helper scripts need Python 3.9+ (PyYAML only to read YAML files). Screenshots need a browser tool, generated imagery needs an image tool; without them the skill falls back and says so. Sibling skills are optional.
 metadata:
   version: "1.0.0"
+  author: "Rohit Badetia"
+  tags: "product-design, creative-direction, ux, brand, app, website, mascot"
+  triggers: "build me an app; design a product from an idea; take this app to the next level; redesign with a creative direction; design the brand and UI; mera idea hai poora product banao; app ko next level le jao"
 ---
 
 # Creative Product Studio

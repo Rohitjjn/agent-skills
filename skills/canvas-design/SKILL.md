@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/canvas-design maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: canvas-design
 description: Create original posters, art pieces and other static visual designs as .png or .pdf, guided by a written design philosophy. Use when the user asks for a poster, cover, print, artwork, event or album graphic, identity piece or any single-page designed visual, including requests that give only a subject and a mood. Produces a short design-philosophy .md plus the finished canvas, and checks the render for margins, collisions and palette discipline.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/canvas-design (Apache-2.0)"
+  tags: "poster, art, print, png, pdf"
+  triggers: "design a poster; make a flyer or cover art; event graphic; print artwork as PNG or PDF; concert flyer; fair poster"
 ---
 
 # Canvas Design

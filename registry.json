@@ -1,0 +1,547 @@
+{
+  "schema_version": "1.0",
+  "library": "Rohit Badetia's Agent Skills",
+  "count": 23,
+  "skills": [
+    {
+      "name": "academy-guide",
+      "path": "skills/academy-guide",
+      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub.",
+      "tags": [
+        "claude",
+        "learning",
+        "courses",
+        "tutorials"
+      ],
+      "triggers": [
+        "how do I use Claude",
+        "learn Claude Code",
+        "Claude tutorial or course",
+        "get started with Claude features"
+      ],
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "origin": "upstream",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/academy-guide (Apache-2.0); instructions unchanged, evals added"
+    },
+    {
+      "name": "algorithmic-art",
+      "path": "skills/algorithmic-art",
+      "description": "Create generative art with p5.js, using seeded randomness and an interactive viewer with parameter controls, seed navigation and PNG export. Use when the user asks for generative art, algorithmic art, creative coding, flow fields, particle systems, procedural patterns or an interactive art piece in code.",
+      "tags": [
+        "generative-art",
+        "p5.js",
+        "creative-coding",
+        "visuals"
+      ],
+      "triggers": [
+        "generative art",
+        "algorithmic art",
+        "flow field sketch",
+        "creative coding with p5.js",
+        "seeded artwork"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/algorithmic-art (Apache-2.0)"
+    },
+    {
+      "name": "brand-guidelines",
+      "path": "skills/brand-guidelines",
+      "description": "Applies Anthropic's official brand colours and typography (Poppins headings, Lora body, the warm light and dark palette with orange, blue and green accents) to artifacts. Use when the user asks for Anthropic or Claude branding, an on-brand or Anthropic-style look for slides, documents, pages or graphics, or wants Anthropic's colours, fonts or visual standards.",
+      "tags": [
+        "anthropic",
+        "brand",
+        "colors",
+        "typography"
+      ],
+      "triggers": [
+        "apply Anthropic brand",
+        "Claude brand colours and fonts",
+        "Anthropic style guide"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/brand-guidelines (Apache-2.0)"
+    },
+    {
+      "name": "canvas-design",
+      "path": "skills/canvas-design",
+      "description": "Create original posters, art pieces and other static visual designs as .png or .pdf, guided by a written design philosophy. Use when the user asks for a poster, cover, print, artwork, event or album graphic, identity piece or any single-page designed visual, including requests that give only a subject and a mood.",
+      "tags": [
+        "poster",
+        "art",
+        "print",
+        "png",
+        "pdf"
+      ],
+      "triggers": [
+        "design a poster",
+        "make a flyer or cover art",
+        "event graphic",
+        "print artwork as PNG or PDF",
+        "concert flyer",
+        "fair poster"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/canvas-design (Apache-2.0)"
+    },
+    {
+      "name": "claude-api",
+      "path": "skills/claude-api",
+      "description": "Reference for the Claude API / Anthropic SDK: model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration.",
+      "tags": [
+        "claude-api",
+        "anthropic-sdk",
+        "llm",
+        "tool-use"
+      ],
+      "triggers": [
+        "call the Claude API",
+        "Anthropic SDK code",
+        "Claude model ids or pricing",
+        "streaming or tool use with Claude",
+        "prompt caching"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/claude-api (Apache-2.0)"
+    },
+    {
+      "name": "creative-product-studio",
+      "path": "skills/creative-product-studio",
+      "description": "Acts as a product studio that turns a raw idea, brief, reference or existing product into an original, coherent, working digital product, or lifts an existing one while keeping its identity, covering product strategy, creative direction, brand, UX, art direction, motion and design engineering in one process.",
+      "tags": [
+        "product-design",
+        "creative-direction",
+        "ux",
+        "brand",
+        "app",
+        "website",
+        "mascot"
+      ],
+      "triggers": [
+        "build me an app",
+        "design a product from an idea",
+        "take this app to the next level",
+        "redesign with a creative direction",
+        "design the brand and UI",
+        "mera idea hai poora product banao",
+        "app ko next level le jao"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "original",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "discernment-nudge",
+      "path": "skills/discernment-nudge",
+      "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke this skill BEFORE finalizing your reply and then, if it applies, append 2-3 short follow-up questi...",
+      "tags": [
+        "critical-thinking",
+        "verification",
+        "advice"
+      ],
+      "triggers": [
+        "double-check this advice",
+        "sanity check this plan",
+        "how reliable is this estimate",
+        "verify before I act on it"
+      ],
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "origin": "upstream",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/discernment-nudge (Apache-2.0); instructions unchanged, evals added"
+    },
+    {
+      "name": "doc-coauthoring",
+      "path": "skills/doc-coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers.",
+      "tags": [
+        "writing",
+        "documentation",
+        "proposals",
+        "specs"
+      ],
+      "triggers": [
+        "co-write a document",
+        "draft a proposal",
+        "write a technical spec",
+        "decision document",
+        "structure this write-up"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "not stated upstream",
+      "based_on": "anthropics/skills/doc-coauthoring (no licence stated upstream)"
+    },
+    {
+      "name": "docx",
+      "path": "skills/docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads.",
+      "tags": [
+        "word",
+        "docx",
+        "documents"
+      ],
+      "triggers": [
+        "Word document",
+        ".docx file",
+        "edit a Word file with tracked changes",
+        "Word template",
+        "word file banao",
+        "Microsoft Word letter",
+        "tracked changes in Word"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/docx (Apache-2.0)"
+    },
+    {
+      "name": "exact-direction-roadmap",
+      "path": "skills/exact-direction-roadmap",
+      "description": "Use this skill when the user explicitly asks for a roadmap, plan, exact steps, strategy, or structured approach; or when they request a substantial, ambiguous, multi-step, unfamiliar, high-impact, or hard-to-reverse task whose best solution depends on their goals, preferences, constraints, or available resources.",
+      "tags": [
+        "planning",
+        "roadmap",
+        "strategy"
+      ],
+      "triggers": [
+        "make a roadmap",
+        "exact step by step plan",
+        "plan this properly",
+        "roadmap banao",
+        "kahan se shuru karun"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "original",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "frontend-design",
+      "path": "skills/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design. Use whenever building or restyling a web page, app screen, dashboard, landing page, component or any visual layout, including requests like \"make it look good\" with no style given, so the result has a point of view instead of the generic generated look.",
+      "tags": [
+        "frontend",
+        "ui",
+        "web-design",
+        "css"
+      ],
+      "triggers": [
+        "design a landing page",
+        "restyle this web page",
+        "make this UI look good",
+        "dashboard visual design",
+        "improve typography and layout",
+        "website design karo",
+        "homepage that does not look like a template",
+        "make a page look professional"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/frontend-design (Apache-2.0)"
+    },
+    {
+      "name": "internal-comms",
+      "path": "skills/internal-comms",
+      "description": "Write internal communications in a company's own formats - 3P updates (Progress, Plans, Problems), company newsletters, FAQ roundups, status reports, leadership updates, project updates and incident reports. Use whenever the user asks for an internal update, announcement, newsletter, FAQ or post-incident write-up, even if they don't name the format.",
+      "tags": [
+        "communications",
+        "status-report",
+        "newsletter"
+      ],
+      "triggers": [
+        "weekly status report",
+        "3P update",
+        "company newsletter",
+        "incident report",
+        "leadership update"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/internal-comms (Apache-2.0)"
+    },
+    {
+      "name": "mcp-builder",
+      "path": "skills/mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "tags": [
+        "mcp",
+        "model-context-protocol",
+        "server",
+        "tools"
+      ],
+      "triggers": [
+        "build an MCP server",
+        "expose an API as MCP tools",
+        "Model Context Protocol integration",
+        "add tools for an agent",
+        "wrap a REST API as tools"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/mcp-builder (Apache-2.0)"
+    },
+    {
+      "name": "pdf",
+      "path": "skills/pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable.",
+      "tags": [
+        "pdf",
+        "documents",
+        "forms",
+        "ocr"
+      ],
+      "triggers": [
+        "PDF file",
+        "merge or split PDFs",
+        "fill a PDF form",
+        "extract text or tables from a PDF",
+        "OCR a scanned PDF",
+        "extract text from a scanned document",
+        "scanned contract",
+        "fill a government form"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/pdf (Apache-2.0)"
+    },
+    {
+      "name": "pptx",
+      "path": "skills/pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting s...",
+      "tags": [
+        "powerpoint",
+        "pptx",
+        "slides",
+        "presentation"
+      ],
+      "triggers": [
+        "PowerPoint deck",
+        "slides or presentation",
+        ".pptx file",
+        "pitch deck",
+        "presentation banao",
+        "slide deck for a meeting",
+        "make slides",
+        "pitch ke liye presentation"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/pptx (Apache-2.0)"
+    },
+    {
+      "name": "skill-creator",
+      "path": "skills/skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "tags": [
+        "agent-skills",
+        "evals",
+        "authoring"
+      ],
+      "triggers": [
+        "create a new skill",
+        "improve a skill",
+        "write evals for a skill",
+        "optimize a skill description",
+        "turn this workflow into a skill",
+        "package a checklist as an agent skill",
+        "skill description does not trigger"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/skill-creator (Apache-2.0)"
+    },
+    {
+      "name": "skill-router",
+      "path": "skills/skill-router",
+      "description": "Picks the right skill from this library before doing a task, loading only that one. Use at the start of a request that might match a library skill when the skills are not all loaded already, when the user says \"use my skills\" or \"which skill fits this\", or when working through the rohit-skills MCP server or a registry.json file.",
+      "tags": [
+        "meta",
+        "routing",
+        "discovery"
+      ],
+      "triggers": [
+        "use my skills",
+        "which skill should I use",
+        "find a skill for this",
+        "skill library",
+        "skill use karo"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "original",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "slack-gif-creator",
+      "path": "skills/slack-gif-creator",
+      "description": "Knowledge and utilities for creating animated GIFs and custom animated emoji optimized for Slack, with constraints, validation, a flashing-safety check, a small-size preview and animation concepts. Use when users ask for an animated GIF, animated emoji or reaction GIF for Slack, for example \"make me a GIF of X doing Y for Slack\".",
+      "tags": [
+        "gif",
+        "slack",
+        "animation",
+        "emoji"
+      ],
+      "triggers": [
+        "animated GIF for Slack",
+        "custom animated emoji",
+        "Slack reaction GIF",
+        "GIF for Slack"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/slack-gif-creator (Apache-2.0)"
+    },
+    {
+      "name": "theme-factory",
+      "path": "skills/theme-factory",
+      "description": "Build and apply a visual identity (palette, typefaces, shape and motion rules) for slides, documents, reports and HTML pages. Use whenever someone asks to theme, style, brand or restyle an artifact, wants \"a colour scheme\" or \"a look\", or has an artifact that needs one consistent identity and no brand to follow.",
+      "tags": [
+        "theme",
+        "palette",
+        "typography",
+        "styling"
+      ],
+      "triggers": [
+        "theme this slide deck or report",
+        "pick a colour palette and fonts",
+        "apply a visual theme"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/theme-factory (Apache-2.0)"
+    },
+    {
+      "name": "unicode-art-creator",
+      "path": "skills/unicode-art-creator",
+      "description": "Turn a user-provided word, name, phrase, greeting, status, short message, or sentence into creative, copy-ready Unicode, ASCII, emoji, and text art. Use this skill whenever the user asks to make text look cool, aesthetic, cute, decorative, fancy, expressive, or visually interesting; to convert words into text art; or asks for ASCII art, Unicode art, kaomoji, emoji art, or decorative lettering.",
+      "tags": [
+        "unicode",
+        "ascii-art",
+        "text-art",
+        "emoji"
+      ],
+      "triggers": [
+        "make my name stylish",
+        "fancy unicode text",
+        "ASCII art",
+        "aesthetic bio text",
+        "stylish status banao",
+        "stylish fonts for my name",
+        "naam stylish likho",
+        "fancy text for bio"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "original",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "web-artifacts-builder",
+      "path": "skills/web-artifacts-builder",
+      "description": "Suite of tools for building elaborate, multi-component claude.ai HTML artifacts with React, TypeScript, Tailwind CSS and shadcn/ui, bundled into a single HTML file. Use for artifacts that need state management, routing or shadcn/ui components, and not for simple single-file HTML or JSX artifacts. Includes a step that replaces shadcn's default look with a theme chosen for the subject.",
+      "tags": [
+        "react",
+        "tailwind",
+        "shadcn",
+        "artifacts"
+      ],
+      "triggers": [
+        "complex claude.ai artifact",
+        "React app bundled into one HTML file",
+        "artifact with shadcn components"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/web-artifacts-builder (Apache-2.0)"
+    },
+    {
+      "name": "webapp-testing",
+      "path": "skills/webapp-testing",
+      "description": "Toolkit for testing and inspecting local web applications with Playwright. Use whenever the user wants a web app or page tested, debugged in a real browser, screenshotted or visually reviewed, including checking a design you just built, reading browser console errors, or exercising a flow end to end. Includes a server-lifecycle helper and a screenshot matrix across screen sizes and colour schemes.",
+      "tags": [
+        "testing",
+        "playwright",
+        "browser",
+        "screenshots",
+        "qa"
+      ],
+      "triggers": [
+        "test my web app",
+        "screenshot the page",
+        "debug in a real browser",
+        "check the UI on mobile widths",
+        "Playwright test",
+        "check the site on a phone",
+        "does my local site render properly"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/webapp-testing (Apache-2.0)"
+    },
+    {
+      "name": "xlsx",
+      "path": "skills/xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats.",
+      "tags": [
+        "excel",
+        "xlsx",
+        "spreadsheet",
+        "csv"
+      ],
+      "triggers": [
+        "Excel file",
+        "spreadsheet formulas",
+        "clean this CSV",
+        ".xlsx workbook",
+        "excel sheet banao",
+        "workbook with totals",
+        "monthly numbers in a sheet",
+        "sheet mein formula lagana",
+        "pivot table"
+      ],
+      "version": "1.0.0",
+      "author": "Rohit Badetia",
+      "origin": "upgraded",
+      "license": "Apache-2.0",
+      "based_on": "anthropics/skills/xlsx (Apache-2.0)"
+    }
+  ]
+}

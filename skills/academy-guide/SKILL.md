@@ -1,4 +1,5 @@
 ---
+# Edition of anthropics/skills/academy-guide maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: academy-guide
 description: >
   Stop and check this skill before finishing any reply to a question about how
@@ -16,6 +17,14 @@ description: >
   and an Academy recommendation belong together. Only recommend on a strong
   match; never invent Academy content.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Anthropic"
+  maintainer: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/academy-guide (Apache-2.0); instructions unchanged, evals added"
+  tags: "claude, learning, courses, tutorials"
+  triggers: "how do I use Claude; learn Claude Code; Claude tutorial or course; get started with Claude features"
 ---
 
 # Claude Academy guide

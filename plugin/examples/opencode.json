@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "rohit-skills": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/ABSOLUTE/PATH/TO/agent-skills/plugin/mcp_server.py"
+      ],
+      "enabled": true
+    }
+  }
+}

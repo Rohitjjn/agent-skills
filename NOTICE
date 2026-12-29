@@ -1,0 +1,13 @@
+Rohit Badetia's Agent Skills
+Copyright 2026 Rohit Badetia (original skills, upgrades and library tooling).
+
+This product includes agent skills originally developed by Anthropic, PBC
+(https://github.com/anthropics/skills) under the Apache License 2.0. Modified
+files carry a notice saying so; the changes are described in UPGRADE_NOTES.md.
+Anthropic is not affiliated with and does not endorse this repository.
+
+skills/doc-coauthoring: its upstream source states no licence. No rights are
+granted for it here beyond those granted by its copyright owner.
+
+Third-party components bundled with some skills are listed in
+THIRD_PARTY_NOTICES.md and in licence files inside those skills.

@@ -1,4 +1,5 @@
 # Post-hoc Analyzer Agent
+<!-- Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md. -->
 
 Analyze blind comparison results to understand WHY the winner won and generate improvement suggestions.
 

@@ -1,4 +1,5 @@
 # Golden Hour
+<!-- Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md. -->
 
 A rich and warm autumnal palette that creates an inviting and sophisticated atmosphere.
 

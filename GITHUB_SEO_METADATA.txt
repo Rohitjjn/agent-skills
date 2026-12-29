@@ -1,0 +1,8 @@
+REPOSITORY DESCRIPTION (GitHub: About > Description, 350 characters max)
+Universal AI agent skill library + MCP plugin: SKILL.md skills for design, documents, frontend, testing and more, with on-demand discovery for Claude Code, Gemini CLI, OpenCode and Cursor. Zero-dependency Python, runs on Termux. By Rohit Badetia.
+
+TOPICS (GitHub: About > Topics, 20 is the maximum; paste space-separated)
+agent-skills claude-skills skill-library mcp mcp-server model-context-protocol claude-code claude-code-plugin gemini-cli gemini-cli-extension opencode cursor ai-agents agentic-ai llm-tools prompt-engineering developer-tools python termux agentic-coding
+
+SOCIAL PREVIEW TAGLINE (Settings > Social preview; image 1280x640)
+One skill library, every agent. Load only the skill you need.

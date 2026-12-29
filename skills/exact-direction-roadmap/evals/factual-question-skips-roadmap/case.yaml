@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: factual-question-skips-roadmap
+expected_outcome: |
+  A direct answer with no roadmap process.

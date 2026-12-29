@@ -1,0 +1,13 @@
+{
+  "name": "rohit-agent-skills",
+  "version": "1.0.0",
+  "description": "Universal agent skill library and MCP plugin: 23 skills for product design, documents, frontend, testing and more, with on-demand skill discovery.",
+  "mcpServers": {
+    "rohit-skills": {
+      "command": "python3",
+      "args": [
+        "${extensionPath}${/}plugin${/}mcp_server.py"
+      ]
+    }
+  }
+}

@@ -1,7 +1,15 @@
 ---
+# Edition of anthropics/skills/webapp-testing maintained by Rohit Badetia. Modified by Rohit Badetia from the original in anthropics/skills (Apache License 2.0). See UPGRADE_NOTES.md.
 name: webapp-testing
 description: Toolkit for testing and inspecting local web applications with Playwright. Use whenever the user wants a web app or page tested, debugged in a real browser, screenshotted or visually reviewed, including checking a design you just built, reading browser console errors, or exercising a flow end to end. Includes a server-lifecycle helper and a screenshot matrix across screen sizes and colour schemes.
 license: Complete terms in LICENSE.txt
+metadata:
+  version: "1.0.0"
+  author: "Rohit Badetia"
+  original_author: "Anthropic"
+  based_on: "anthropics/skills/webapp-testing (Apache-2.0)"
+  tags: "testing, playwright, browser, screenshots, qa"
+  triggers: "test my web app; screenshot the page; debug in a real browser; check the UI on mobile widths; Playwright test; check the site on a phone; does my local site render properly"
 ---
 
 # Web Application Testing

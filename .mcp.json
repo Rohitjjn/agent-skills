@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rohit-skills": {
+      "command": "${PYTHON:-python3}",
+      "args": [
+        "plugin/mcp_server.py"
+      ]
+    }
+  }
+}

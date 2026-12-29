@@ -1,4 +1,4 @@
-# Rohit Badetia's Agent Skills
+# Rohitjjn's Agent Skills
 
 **A universal agent skill library that is also an installable MCP plugin.** 23 skills written as `SKILL.md` folders, with discovery that loads only the one you need. Python standard library only; no packages to install.
 
@@ -8,7 +8,7 @@
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-d97757)
 ![Gemini CLI](https://img.shields.io/badge/Gemini%20CLI-extension-1a73e8)
 
-Built by [Rohit Badetia](https://github.com/Rohitjjn). Includes upgraded skills originally by Anthropic ([credits](CREDITS.md)). Not affiliated with Anthropic.
+Built by [Rohitjjn](https://github.com/Rohitjjn). Includes upgraded skills originally by Anthropic ([credits](CREDITS.md)). Not affiliated with Anthropic.
 
 ## Option 1: Install as an MCP plugin
 
@@ -71,10 +71,10 @@ python3 cli/install.py --target ~/path/to/skills      # any other agent's skills
 
 | Skill | What it does | Origin |
 |---|---|---|
-| [`creative-product-studio`](skills/creative-product-studio/SKILL.md) | Turns an idea or existing product into a designed, working product | **Original** · Rohit Badetia |
-| [`exact-direction-roadmap`](skills/exact-direction-roadmap/SKILL.md) | Asks the right questions, then writes an exact roadmap before any work | **Original** · Rohit Badetia |
-| [`skill-router`](skills/skill-router/SKILL.md) | Picks the one skill that fits a request | **Original** · Rohit Badetia |
-| [`unicode-art-creator`](skills/unicode-art-creator/SKILL.md) | Stylish Unicode text and ASCII art | **Original** · Rohit Badetia |
+| [`creative-product-studio`](skills/creative-product-studio/SKILL.md) | Turns an idea or existing product into a designed, working product | **Original** · Rohitjjn |
+| [`exact-direction-roadmap`](skills/exact-direction-roadmap/SKILL.md) | Asks the right questions, then writes an exact roadmap before any work | **Original** · Rohitjjn |
+| [`skill-router`](skills/skill-router/SKILL.md) | Picks the one skill that fits a request | **Original** · Rohitjjn |
+| [`unicode-art-creator`](skills/unicode-art-creator/SKILL.md) | Stylish Unicode text and ASCII art | **Original** · Rohitjjn |
 | [`algorithmic-art`](skills/algorithmic-art/SKILL.md) | Seeded generative art with p5.js | Upgraded from Anthropic |
 | [`brand-guidelines`](skills/brand-guidelines/SKILL.md) | Applies Anthropic's own brand colours and type | Upgraded from Anthropic |
 | [`canvas-design`](skills/canvas-design/SKILL.md) | Posters and static art as PNG or PDF | Upgraded from Anthropic |
